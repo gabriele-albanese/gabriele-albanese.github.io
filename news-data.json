@@ -1,7 +1,40 @@
 {
-  "updated": "2026-11-28T19:01:19.400395+00:00",
+  "updated": "2026-11-28T23:00:32.247511+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "6ff4983a85",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "28 Nov 2026",
+      "timestamp": "2026-11-28T22:28:01+00:00",
+      "score": 4
+    },
+    {
+      "id": "68423e5cf5",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "28 Nov 2026",
+      "timestamp": "2026-11-28T20:45:00+00:00",
+      "score": 6
+    },
+    {
+      "id": "783bb56748",
+      "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
+      "url": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
+      "summary": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "28 Nov 2026",
+      "timestamp": "2026-11-28T20:19:56+00:00",
+      "score": 4
+    },
     {
       "id": "e4d613bdad",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -2167,39 +2200,6 @@
       "topic": "tech",
       "date": "17 Nov 2026",
       "timestamp": "2026-11-17T11:00:00+00:00",
-      "score": 6
-    },
-    {
-      "id": "1632816037",
-      "title": "Introducing ChatGPT for Sales",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T08:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "f2812a4ba9",
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T00:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "fa0dad41f9",
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T00:00:00+00:00",
       "score": 6
     }
   ]
