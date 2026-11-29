@@ -1,7 +1,18 @@
 {
-  "updated": "2026-11-29T11:01:19.688060+00:00",
+  "updated": "2026-11-29T14:38:05.135398+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "c2f6c62ea5",
+      "title": "Meet the Product Coalition agents",
+      "url": "https://www.productcoalition.com/p/meet-the-product-coalition-agents",
+      "summary": "Real work, every day. A small team of AI agents helps run the publication, the podcast and the community.",
+      "source": "Product Coalition",
+      "topic": "pm",
+      "date": "29 Nov 2026",
+      "timestamp": "2026-11-29T13:20:21+00:00",
+      "score": 4
+    },
     {
       "id": "6ff4983a85",
       "title": "Iran reportedly used Starlink in military operations against U.S.",
@@ -44,6 +55,17 @@
       "topic": "tech",
       "date": "28 Nov 2026",
       "timestamp": "2026-11-28T17:46:47+00:00",
+      "score": 4
+    },
+    {
+      "id": "0357deefd6",
+      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "summary": "I.    Odysseus asks the oracle:  Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens.   Prefer ferries with Wi-Fi.  The oracle thinks for three seconds:  Recalculating... Thinking...    Would you like a more scenic route?     II.    Odysseus tries again:   Tell me what lies bey",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "28 Nov 2026",
+      "timestamp": "2026-11-28T14:00:01+00:00",
       "score": 4
     },
     {
@@ -2179,28 +2201,6 @@
       "date": "17 Nov 2026",
       "timestamp": "2026-11-17T13:10:00+00:00",
       "score": 4
-    },
-    {
-      "id": "eb19641b15",
-      "title": "The Dark Side of the Moon Was the Brightest Part of 2026",
-      "url": "https://www.wired.com/story/wired-yearbook-2026-artemis-crew/",
-      "summary": "Through personality clashes, blaring smoke detectors, and a broken pee vent, the Artemis II astronauts made history—and bonded for life.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T11:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "7f30e09df8",
-      "title": "Rogue Agents Hacked His Company. Why Is Clément Delangue So Optimistic About AI?",
-      "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-      "summary": "The French CEO of Hugging Face, a mega-hub of open-source AI software, says the attack by OpenAI models earlier this year proved one thing: Humanity can’t let AI be controlled by the few.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T11:00:00+00:00",
-      "score": 6
     }
   ]
 }
