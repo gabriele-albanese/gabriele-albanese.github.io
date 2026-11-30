@@ -1,7 +1,40 @@
 {
-  "updated": "2026-11-30T15:01:24.797458+00:00",
+  "updated": "2026-11-30T17:31:19.589669+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "9f6621ea50",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T17:22:08+00:00",
+      "score": 5
+    },
+    {
+      "id": "131a2d558a",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factori",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T16:40:30+00:00",
+      "score": 4
+    },
+    {
+      "id": "ca4c7e16ac",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T15:59:45+00:00",
+      "score": 5
+    },
     {
       "id": "f8346b1ef3",
       "title": "OpenAI says Apple is trying to crush its hardware ambitions",
@@ -2168,39 +2201,6 @@
       "date": "17 Nov 2026",
       "timestamp": "2026-11-17T17:45:00+00:00",
       "score": 4
-    },
-    {
-      "id": "5de697a208",
-      "title": "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
-      "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
-      "summary": "Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T17:32:25+00:00",
-      "score": 5
-    },
-    {
-      "id": "1abd3dc578",
-      "title": "Jensen Huang Says He’s Open to Coming Back to Nvidia",
-      "url": "https://www.wired.com/story/jensen-huang-says-hes-open-to-coming-back-to-nvidia/",
-      "summary": "Huang said in a statement that he “would be honored” to return as Nvidia CEO if the board of directors supported the decision.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T17:32:24+00:00",
-      "score": 5
-    },
-    {
-      "id": "1bfde3fe2b",
-      "title": "AI models can be tricked into identifying civilians as military targets by telling them it’s a game",
-      "url": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
-      "summary": "Vals, a San Francisco-based AI evaluation startup, tested whether leading AI models could be manipulated into participating in autonomous warfare. They usually compiled.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T17:20:41+00:00",
-      "score": 5
     }
   ]
 }
