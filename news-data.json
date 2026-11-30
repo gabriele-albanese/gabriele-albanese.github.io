@@ -1,7 +1,18 @@
 {
-  "updated": "2026-11-29T23:24:04.147415+00:00",
+  "updated": "2026-11-30T03:01:20.870075+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "84c409f3f8",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T00:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "944f2102ad",
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "17 Nov 2026",
       "timestamp": "2026-11-17T14:00:29+00:00",
-      "score": 4
-    },
-    {
-      "id": "3d9e910c86",
-      "title": "AI Is Giving Optical Computing Another Shot",
-      "url": "https://spectrum.ieee.org/optical-computing-ai",
-      "summary": "The idea of computing  with light has been  around  for over 70 years, but until recently it’s remained largely in the realm of research. Over the past few years, though, optical computing has emerged as a fast-growing industry: Market valuation of companies in this sector now to",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T14:00:03+00:00",
       "score": 4
     }
   ]
