@@ -1,7 +1,73 @@
 {
-  "updated": "2026-11-30T19:01:27.425362+00:00",
+  "updated": "2026-11-30T23:01:27.273042+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "b3f84be7b6",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T22:19:21+00:00",
+      "score": 4
+    },
+    {
+      "id": "c6ad674486",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T21:17:40+00:00",
+      "score": 5
+    },
+    {
+      "id": "8e4078ff41",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T20:59:55+00:00",
+      "score": 4
+    },
+    {
+      "id": "73ffbd7264",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T20:13:36+00:00",
+      "score": 4
+    },
+    {
+      "id": "acd6906d6a",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T20:09:28+00:00",
+      "score": 4
+    },
+    {
+      "id": "f8eefe69f8",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T19:14:57+00:00",
+      "score": 4
+    },
     {
       "id": "b4816ca86c",
       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -23,6 +89,17 @@
       "date": "30 Nov 2026",
       "timestamp": "2026-11-30T17:22:08+00:00",
       "score": 5
+    },
+    {
+      "id": "7304733235",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T17:00:00+00:00",
+      "score": 4
     },
     {
       "id": "131a2d558a",
@@ -132,6 +209,28 @@
       "topic": "tech",
       "date": "30 Nov 2026",
       "timestamp": "2026-11-30T07:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "a7cf6815d7",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T00:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "6135b1f2ea",
+      "title": "Executive brief: How Ohio can play to win in the next economy",
+      "url": "https://www.mckinsey.com/industries/social-sector/our-insights/executive-brief-how-ohio-can-play-to-win-in-the-next-economy",
+      "summary": "Ohio is the best state for business in the United States. Carving a path to continued leadership and sustainable prosperity in the rapidly evolving next economy demands bold action.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T00:00:00+00:00",
       "score": 5
     },
     {
@@ -2101,105 +2200,6 @@
       "topic": "tech",
       "date": "17 Nov 2026",
       "timestamp": "2026-11-17T23:04:35+00:00",
-      "score": 4
-    },
-    {
-      "id": "fcd1652eaf",
-      "title": "Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/",
-      "summary": "The former CEO offered to return to his top role at the company after his resignation last week.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T22:42:27+00:00",
-      "score": 4
-    },
-    {
-      "id": "fc1294d531",
-      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-      "summary": "Amazon will own just under 15% of Anthropic after the IPO, with the option to go much higher. Google is a close second with holdings of nearly 14%.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T22:29:05+00:00",
-      "score": 4
-    },
-    {
-      "id": "6828f3afa8",
-      "title": "Nvidia’s Board Has No Plans to Bring Back Jensen Huang",
-      "url": "https://www.wired.com/story/nvidias-board-has-no-plans-to-reinstate-jensen-huang/",
-      "summary": "Despite pressure from President Trump, Elon Musk, and Silicon Valley executives, Nvidia’s board says it “does not intend” to reinstate the company’s ousted CEO.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T22:19:19+00:00",
-      "score": 5
-    },
-    {
-      "id": "50f33a0b80",
-      "title": "SEC reportedly investigating Nvidia amid Huang exit",
-      "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
-      "summary": "The SEC is opening a probe into Nvidia following the departure of CEO Jensen Huang, who admitted to an affair with an alleged Chinese spy, reports The Wall Street Journal.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T21:48:07+00:00",
-      "score": 4
-    },
-    {
-      "id": "4744f1cb7f",
-      "title": "Model ML raises $250M to automate investment banking grunt work",
-      "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-      "summary": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new developments affect their analysis.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T19:32:11+00:00",
-      "score": 4
-    },
-    {
-      "id": "8668252c7c",
-      "title": "Google expands access to Gemini Tasks, which can help with calls, purchases",
-      "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-      "summary": "Gemini's Task mode can help users coordinate calls, log into websites, and even make purchases on the user's behalf.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T19:02:20+00:00",
-      "score": 4
-    },
-    {
-      "id": "1db1944c31",
-      "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-      "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-      "summary": "Policymakers, technologists, and members of the public have raised concerns about the harm AI’s rapid advancement might cause to society. Their concerns include bias, data privacy violations, the spread of misinformation, and losing control of AI agents.  Those issues are relativ",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T19:00:03+00:00",
-      "score": 4
-    },
-    {
-      "id": "715304121f",
-      "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-      "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-      "summary": "Google's Gemini update extending chat retention will roll out globally over the coming weeks.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T18:48:23+00:00",
-      "score": 4
-    },
-    {
-      "id": "70847261d6",
-      "title": "OpenAI sued by California after admitting to 80 loss-of-control incidents",
-      "url": "https://arstechnica.com/tech-policy/2026/11/california-sues-openai-to-stop-public-nuisance-of-out-of-control-ai-agents/",
-      "summary": "AG: OpenAI tested dangerous AI without proper oversight and misled public about it.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T18:13:34+00:00",
       "score": 4
     }
   ]
