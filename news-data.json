@@ -1,7 +1,18 @@
 {
-  "updated": "2026-11-30T17:31:19.589669+00:00",
+  "updated": "2026-11-30T19:01:27.425362+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "b4816ca86c",
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T18:02:03+00:00",
+      "score": 4
+    },
     {
       "id": "9f6621ea50",
       "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -88,6 +99,17 @@
       "topic": "ai",
       "date": "30 Nov 2026",
       "timestamp": "2026-11-30T13:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "918119b97d",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "30 Nov 2026",
+      "timestamp": "2026-11-30T08:00:00+00:00",
       "score": 5
     },
     {
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "17 Nov 2026",
       "timestamp": "2026-11-17T18:13:34+00:00",
-      "score": 4
-    },
-    {
-      "id": "77b806b8d1",
-      "title": "Hydropower hit record lows in the US Southwest this summer",
-      "url": "https://www.technologyreview.com/2026/11/17/1148742/hydropower-drought-colorado-river/",
-      "summary": "The US Southwest generated 28% less electricity via hydropower between April and August than the 10-year average, according to new data from the US Energy Information Administration. Most hydropower plants in the US rely on dams to hold back water, creating reservoirs. The water ",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T17:52:10+00:00",
-      "score": 4
-    },
-    {
-      "id": "b02ac3a3fe",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T17:45:00+00:00",
       "score": 4
     }
   ]
