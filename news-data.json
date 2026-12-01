@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-01T07:57:48.799839+00:00",
+  "updated": "2026-12-01T11:01:25.557395+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "36226fa235",
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T10:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "3525699842",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news comes after days of speculation among AI and security researchers about a “bombshell",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T10:25:16+00:00",
+      "score": 4
+    },
+    {
+      "id": "8db21c52b2",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T08:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "4c7465e3d9",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T08:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "9e95cbc0d1",
       "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
@@ -11,6 +55,17 @@
       "topic": "tech",
       "date": "01 Dec 2026",
       "timestamp": "2026-12-01T06:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "2094d0e958",
+      "title": "Agentic supply chain: A new operating model for a volatile world",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+      "summary": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T00:00:00+00:00",
       "score": 4
     },
     {
@@ -2145,61 +2200,6 @@
       "topic": "ai",
       "date": "18 Nov 2026",
       "timestamp": "2026-11-18T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "6cc0bdc2d0",
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:00:00+00:00",
-      "score": 6
-    },
-    {
-      "id": "a2f695ac2f",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "bb50ae112f",
-      "title": "What is cloud computing? -test",
-      "url": "https://www.mckinsey.com/what-is-cloud-computing--test",
-      "summary": "Cloud computing allows companies to store their infrastructures remotely via the internet, ultimately reducing costs and creating value.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "1fc2c5e89f",
-      "title": "What is cloud computing? -test",
-      "url": "https://www.mckinsey.com/our-people/what-is-cloud-computing--test",
-      "summary": "Cloud computing allows companies to store their infrastructures remotely via the internet, ultimately reducing costs and creating value.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a91e4c81d5",
-      "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
-      "summary": "Nvidia's interim CEO says the company is done selling chips to China. How much will that cost?",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "17 Nov 2026",
-      "timestamp": "2026-11-17T23:37:48+00:00",
       "score": 4
     }
   ]
