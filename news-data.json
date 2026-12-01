@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-01T11:01:25.557395+00:00",
+  "updated": "2026-12-01T15:01:35.712015+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "75d9f00565",
+      "title": "Be brief. Be brilliant. Be gone.",
+      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "summary": "How to communicate effectively to executives in high-stakes situations",
+      "source": "Lenny's Newsletter",
+      "topic": "pm",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T14:03:50+00:00",
+      "score": 4
+    },
+    {
+      "id": "0e829b8269",
+      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+      "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
+      "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&amp;T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel   Neuromancer   gave us language ",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T14:00:01+00:00",
+      "score": 4
+    },
+    {
+      "id": "04560deccd",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "e0dd88e234",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T14:00:00+00:00",
+      "score": 6
+    },
+    {
+      "id": "3b564a1fc6",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new f",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T13:10:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "a2ed34448d",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T13:00:00+00:00",
+      "score": 6
+    },
+    {
+      "id": "1dc831bda6",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T12:00:00+00:00",
+      "score": 6
+    },
     {
       "id": "36226fa235",
       "title": "Congress Wants to Know What Jensen Huang Knew, and When",
@@ -2124,83 +2201,6 @@
       "date": "18 Nov 2026",
       "timestamp": "2026-11-18T08:00:00+00:00",
       "score": 6
-    },
-    {
-      "id": "32f46a407a",
-      "title": "Research acceleration: The jagged frontier",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T08:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "62857bef72",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T06:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "0b08a5d2f5",
-      "title": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future  deals in doubt",
-      "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-      "summary": "The value of Nvidia’s private investments has nearly tripled over the past nine months, fueled by Jensen Huang’s aggressive dealmaking and rising valuations of its existing portfolio companies.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T01:44:21+00:00",
-      "score": 4
-    },
-    {
-      "id": "6683ef2710",
-      "title": "‘The Predators Are Real’: Senate Hearing Slams Roblox Over Child Sex Abuse",
-      "url": "https://www.wired.com/story/the-predators-are-real-senate-hearing-slams-roblox-over-child-sex-abuse/",
-      "summary": "US Senators Josh Hawley and Dick Durbin have introduced legislation to make it easier for families to sue if their child has been harmed through the massive gaming platform.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:32:39+00:00",
-      "score": 4
-    },
-    {
-      "id": "1bbe22dae0",
-      "title": "Nvidia promises that revenue will keep soaring — for now",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
-      "summary": "Despite the turmoil Nvidia is in after the departure of its disgraced founder and CEO Jensen Huang, the company projected that its streak of record-breaking revenue isn't about to stop.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:16:50+00:00",
-      "score": 4
-    },
-    {
-      "id": "7b824a14b1",
-      "title": "What is cloud computing? -test",
-      "url": "https://www.mckinsey.com/our-people/what-is-cloud-computing-for-product-testing-only---hidden-from-search",
-      "summary": "Cloud computing allows companies to store their infrastructures remotely via the internet, ultimately reducing costs and creating value.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "4739d25187",
-      "title": "The Silent Consensus",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T00:00:00+00:00",
-      "score": 4
     }
   ]
 }
