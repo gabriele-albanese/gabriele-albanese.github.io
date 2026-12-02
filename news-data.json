@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-01T23:01:22.865499+00:00",
+  "updated": "2026-12-02T03:01:22.901492+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "ae7a006311",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T23:45:58+00:00",
+      "score": 4
+    },
+    {
+      "id": "76e1742b8c",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "01 Dec 2026",
+      "timestamp": "2026-12-01T23:25:16+00:00",
+      "score": 5
+    },
     {
       "id": "4dc1d6527b",
       "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
@@ -2179,28 +2201,6 @@
       "date": "18 Nov 2026",
       "timestamp": "2026-11-18T17:00:00+00:00",
       "score": 4
-    },
-    {
-      "id": "d85f9b5e91",
-      "title": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool",
-      "url": "https://www.wired.com/story/artex-ai-hacking-tools/",
-      "summary": "Artex and similar penetration testing tools allow newbie hackers to scan targeted systems for vulnerabilities and successfully wage attacks using prompts fed to chatbots.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T16:35:24+00:00",
-      "score": 4
-    },
-    {
-      "id": "7437586651",
-      "title": "OpenAI CEO Sam Altman says it’s ‘hard to imagine the AI industry without Jensen’",
-      "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-      "summary": "Nvidia founder and former CEO Jensen Huang stepped down last week amid several scandals, including an affair with an alleged Chinese spy.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T16:14:09+00:00",
-      "score": 5
     }
   ]
 }
