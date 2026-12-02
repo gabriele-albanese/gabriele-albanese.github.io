@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-02T09:33:37.380780+00:00",
+  "updated": "2026-12-02T11:01:25.699034+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "2629816860",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI ",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "5cddc5cd0a",
       "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "18 Nov 2026",
       "timestamp": "2026-11-18T17:33:07+00:00",
-      "score": 4
-    },
-    {
-      "id": "a402e5afc7",
-      "title": "More banks say customers using AI agents are on their own — even if they get hacked",
-      "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-      "summary": "Citi is the latest major financial institution to put the breaks on personal finance AI agents.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T17:32:10+00:00",
       "score": 4
     }
   ]
