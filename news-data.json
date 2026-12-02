@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-02T19:01:26.574300+00:00",
+  "updated": "2026-12-02T23:01:21.510990+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "77822750c6",
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T21:59:12+00:00",
+      "score": 4
+    },
+    {
+      "id": "c0649df240",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "summary": "The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T21:42:03+00:00",
+      "score": 4
+    },
+    {
+      "id": "83f7513e74",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T20:46:53+00:00",
+      "score": 4
+    },
+    {
+      "id": "2851f03346",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T20:35:19+00:00",
+      "score": 4
+    },
+    {
+      "id": "676fa2e45a",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T20:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "800d00be21",
+      "title": "Flock to lay off 28% of its staff",
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T19:39:10+00:00",
+      "score": 4
+    },
+    {
+      "id": "bbb6e23baa",
+      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+      "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+      "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T19:33:33+00:00",
+      "score": 4
+    },
+    {
+      "id": "92366e634e",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T19:21:36+00:00",
+      "score": 4
+    },
+    {
+      "id": "7298ca9694",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T19:08:06+00:00",
+      "score": 4
+    },
     {
       "id": "39e4f05de0",
       "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
@@ -111,6 +210,17 @@
       "date": "02 Dec 2026",
       "timestamp": "2026-12-02T07:00:00+00:00",
       "score": 4
+    },
+    {
+      "id": "395ef68e91",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T01:05:00+00:00",
+      "score": 5
     },
     {
       "id": "a9ce47e4af",
@@ -2090,116 +2200,6 @@
       "topic": "tech",
       "date": "19 Nov 2026",
       "timestamp": "2026-11-19T14:54:39+00:00",
-      "score": 4
-    },
-    {
-      "id": "b66533c29c",
-      "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
-      "url": "https://spectrum.ieee.org/ai-superintelligence-debate",
-      "summary": "Many people were caught  off guard this past summer when employees of one of the world’s leading AI companies began casually debating whether their products would lead to human extinction. It started when Anthropic researcher Jacob Coxon  announced  his resignation, warning that ",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T12:00:03+00:00",
-      "score": 5
-    },
-    {
-      "id": "144a3faf63",
-      "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself",
-      "url": "https://www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself/",
-      "summary": "Investors betting a barnstorming $107 billion will weigh whether the company’s AI safety strategy and growing public anger towards data centers could impact its growth.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T12:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "7889671f9c",
-      "title": "Voyager Is a Light-Day Away. Here’s How Far That Really Is",
-      "url": "https://www.wired.com/story/voyager-light-day-away-how-far-that-really-is/",
-      "summary": "The distance and forces shaping the venerable craft’s trajectory are mind-boggling reminders of the vastness of space.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T12:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "53bae4c613",
-      "title": "10 Best Therabody Gadgets & Theraguns to Gift This Year (2026)",
-      "url": "https://www.wired.com/gallery/best-theragun-percussive-therapy-devices/",
-      "summary": "From massage guns to compression boots and LED face masks, these Therabody gifts are perfect for anyone who deserves some rest and relaxation.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T10:30:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "6ea811258a",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T08:00:00+00:00",
-      "score": 6
-    },
-    {
-      "id": "0f46293e36",
-      "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-      "summary": "Microsoft CEO Satya Nadella explained why he offered buyouts to 60,000 of his employees in October, essentially urging them to voluntarily quit, rather than reducing the workforce via another massive layoff. The short answer is AI, but not in the way you might expect.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T00:42:56+00:00",
-      "score": 5
-    },
-    {
-      "id": "d4b8936a0d",
-      "title": "Building pharma’s laboratory of the future",
-      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/building-pharmas-laboratory-of-the-future",
-      "summary": "Leading biopharma organizations are integrating artificial intelligence and physical automation into their laboratories to escape the R&amp;D productivity trap.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "ac1e97dc0e",
-      "title": "Stefan Latuski on transforming public sector services at scale",
-      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/stefan-latuski-on-transforming-public-sector-services-at-scale",
-      "summary": "The chief information officer of Germany’s Federal Employment Agency shares how his organization has reimagined customer communication by simplifying and standardizing processes—not just by replacing its technology.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "5d67ac67da",
-      "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
-      "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-      "summary": "The Microsoft CEO downplayed the recent Outlook outage while noting that AI was causing both opportunities and new challenges for securing much of the connected world.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T23:45:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "5ac4e453ed",
-      "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/",
-      "summary": "Microsoft CEO Satya Nadella expressed confidence in Jensen Huang's successor Colette Kress, who is serving as Nvidia's interim CEO.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T23:17:28+00:00",
       "score": 4
     }
   ]
