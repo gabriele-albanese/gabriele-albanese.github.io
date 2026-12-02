@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-02T15:01:26.267409+00:00",
+  "updated": "2026-12-02T19:01:26.574300+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "39e4f05de0",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T18:35:45+00:00",
+      "score": 5
+    },
+    {
+      "id": "8feca21a5b",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T17:02:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "95747d090b",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T16:55:23+00:00",
+      "score": 4
+    },
     {
       "id": "935076eec5",
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
@@ -2167,39 +2200,6 @@
       "topic": "tech",
       "date": "18 Nov 2026",
       "timestamp": "2026-11-18T23:17:28+00:00",
-      "score": 4
-    },
-    {
-      "id": "fac74cc951",
-      "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-      "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-      "summary": "Microsoft's CEO says AI agents could disrupt advertising-driven business models, forcing companies like Amazon to rethink how they compete for customers.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T22:58:11+00:00",
-      "score": 5
-    },
-    {
-      "id": "7406129dbe",
-      "title": "Does Nvidia Got This? Interim CEO Colette Kress Says It’s Got This",
-      "url": "https://www.wired.com/story/guys-really-we-got-this/",
-      "summary": "WIRED is tallying up how many times Nvidia’s interim CEO has assured everyone that the company has everything under control.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T22:16:23+00:00",
-      "score": 4
-    },
-    {
-      "id": "dcfcb32bd4",
-      "title": "Anthropic reportedly prices IPO at $83 a share, above projected range",
-      "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-      "summary": "The long-awaited IPO reportedly values the company at $1.5 trillion on a fully diluted basis.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "18 Nov 2026",
-      "timestamp": "2026-11-18T22:11:15+00:00",
       "score": 4
     }
   ]
