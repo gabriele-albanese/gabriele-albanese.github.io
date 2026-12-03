@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-03T15:01:25.753669+00:00",
+  "updated": "2026-12-03T19:01:24.168765+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "d93e55103b",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T18:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "a1ba9a8e17",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T17:36:34+00:00",
+      "score": 4
+    },
+    {
+      "id": "810162d612",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T16:40:08+00:00",
+      "score": 4
+    },
+    {
+      "id": "58a5308cf4",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T16:27:49+00:00",
+      "score": 4
+    },
+    {
+      "id": "01e51e2d67",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T15:48:02+00:00",
+      "score": 4
+    },
+    {
+      "id": "7dba59d335",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T15:17:42+00:00",
+      "score": 4
+    },
     {
       "id": "eb32c0c1c3",
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -2135,72 +2201,6 @@
       "date": "20 Nov 2026",
       "timestamp": "2026-11-20T07:00:00+00:00",
       "score": 4
-    },
-    {
-      "id": "15417601d2",
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T00:56:01+00:00",
-      "score": 6
-    },
-    {
-      "id": "cc5563ff1b",
-      "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "summary": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T00:43:50+00:00",
-      "score": 4
-    },
-    {
-      "id": "9758db2d9b",
-      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
-      "summary": "On the day Anthropic went public, Fireworks AI’s co-founder made the case for open source models as a cheaper alternative, and addressed the breaches that have cost the company some customers’ trust.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T00:26:03+00:00",
-      "score": 4
-    },
-    {
-      "id": "c2d364619a",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T00:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "3c753634dc",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "762d204a9c",
-      "title": "Elon Musk says SpaceX has a plan to eliminate cell phone dead zones",
-      "url": "https://techcrunch.com/2026/11/19/elon-musk-says-spacex-has-a-plan-to-eliminate-cell-phone-dead-zones/",
-      "summary": "SpaceX CEO Elon Musk said the company has completed the design of a miniature rooftop cell tower that could provide better coverage to mobile phones and eliminate dead zones.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T23:37:56+00:00",
-      "score": 5
     }
   ]
 }
