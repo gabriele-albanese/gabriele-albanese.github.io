@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-02T23:01:21.510990+00:00",
+  "updated": "2026-12-03T03:01:23.161805+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "7dabbf0448",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T02:10:36+00:00",
+      "score": 4
+    },
+    {
+      "id": "b3ee99b404",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T01:44:59+00:00",
+      "score": 4
+    },
+    {
+      "id": "39222ca50f",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T00:54:35+00:00",
+      "score": 4
+    },
+    {
+      "id": "f9c16bf31a",
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T00:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "77822750c6",
       "title": "Our 24 favorite Michael Caine performances",
@@ -221,6 +265,28 @@
       "date": "02 Dec 2026",
       "timestamp": "2026-12-02T01:05:00+00:00",
       "score": 5
+    },
+    {
+      "id": "681a0ed628",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T00:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "cda41b6935",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "02 Dec 2026",
+      "timestamp": "2026-12-02T00:00:00+00:00",
+      "score": 4
     },
     {
       "id": "a9ce47e4af",
@@ -2134,72 +2200,6 @@
       "topic": "ai",
       "date": "19 Nov 2026",
       "timestamp": "2026-11-19T18:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "4e6c3fbd0d",
-      "title": "Meta’s AI agent Muse is mixing up conversations and exposing private data, report says",
-      "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-      "summary": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T17:38:40+00:00",
-      "score": 4
-    },
-    {
-      "id": "fde7b4eb64",
-      "title": "Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents",
-      "url": "https://www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents/",
-      "summary": "The company’s alternate-universe internet serves as a massive sandbox that allows the Chrome team to properly train AI browsing agents—without the risk of them going rogue.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T17:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "bd72c3200d",
-      "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-      "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-      "summary": "Everful has raised $48.5 million to expand its factory-direct sourcing platform, helping retailers source products from overseas manufacturers.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T17:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "e73ee03b16",
-      "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-      "summary": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T16:59:23+00:00",
-      "score": 4
-    },
-    {
-      "id": "3beff62fef",
-      "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-      "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-      "summary": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T16:19:41+00:00",
-      "score": 5
-    },
-    {
-      "id": "6dbad11404",
-      "title": "Anthropic’s IPO puts AI’s circular financing boom to the test",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-      "summary": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T14:54:39+00:00",
       "score": 4
     }
   ]
