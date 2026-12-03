@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-03T07:01:28.530762+00:00",
+  "updated": "2026-12-03T11:01:24.047998+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "f7b05762ad",
+      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+      "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T11:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "9c38e38754",
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "7dabbf0448",
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -2179,28 +2201,6 @@
       "date": "19 Nov 2026",
       "timestamp": "2026-11-19T19:00:02+00:00",
       "score": 4
-    },
-    {
-      "id": "d99624c338",
-      "title": "LLMs will provide accurate climate info, except when they won’t",
-      "url": "https://arstechnica.com/science/2026/11/llms-will-provide-accurate-climate-info-except-when-they-wont/",
-      "summary": "Some models fare better, but all fail in similar ways.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T18:44:39+00:00",
-      "score": 4
-    },
-    {
-      "id": "ffcfd7e32e",
-      "title": "Google gives Gemini the ability to use your Mac for you",
-      "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-      "summary": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T18:09:11+00:00",
-      "score": 5
     }
   ]
 }
