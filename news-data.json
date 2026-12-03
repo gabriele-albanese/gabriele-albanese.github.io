@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-03T19:01:24.168765+00:00",
+  "updated": "2026-12-03T23:01:23.553245+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "cd75ee439b",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T22:46:02+00:00",
+      "score": 4
+    },
+    {
+      "id": "2304f41693",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T22:22:38+00:00",
+      "score": 5
+    },
+    {
+      "id": "3147e17d5a",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T22:13:08+00:00",
+      "score": 4
+    },
+    {
+      "id": "0038f9361e",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T21:38:30+00:00",
+      "score": 4
+    },
+    {
+      "id": "f5cc41b0b1",
+      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T21:35:43+00:00",
+      "score": 5
+    },
+    {
+      "id": "fb633faa87",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T19:52:11+00:00",
+      "score": 4
+    },
     {
       "id": "d93e55103b",
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -176,6 +242,17 @@
       "topic": "tech",
       "date": "03 Dec 2026",
       "timestamp": "2026-12-03T00:54:35+00:00",
+      "score": 4
+    },
+    {
+      "id": "0af1d29c51",
+      "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
+      "summary": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T00:00:00+00:00",
       "score": 4
     },
     {
@@ -2123,83 +2200,6 @@
       "topic": "ai",
       "date": "20 Nov 2026",
       "timestamp": "2026-11-20T18:15:15+00:00",
-      "score": 4
-    },
-    {
-      "id": "6cf9da37f0",
-      "title": "Don’t Bring Jensen Back",
-      "url": "https://www.wired.com/story/dont-bring-jensen-back/",
-      "summary": "A mob of tech bros is clamoring for Nvidia to reinstate Jensen Huang as CEO. It's a bad idea.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T16:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "7bb38e463d",
-      "title": "The Best Pura Deals for Cyber Week (2026)",
-      "url": "https://www.wired.com/story/pura-black-friday-2026/",
-      "summary": "Pura fragrances are 20% off, and diffusers are 30% off through December 6. Here’s what I’d buy after having tested three generations of Pura devices.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T13:30:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "6c7386711b",
-      "title": "Behind Jensen Huang’s exit, questions about a management style reportedly built on fear",
-      "url": "https://techcrunch.com/2026/11/20/behind-jensen-huangs-exit-questions-about-a-management-style-reportedly-built-on-fear/",
-      "summary": "Elon Musk may have been overstating it when he said Nvidia’s employees “love” the ousted Jensen Huang.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T13:25:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "df90abe9ff",
-      "title": "California AG subpoenas Nvidia over worries about Huang’s ties with China",
-      "url": "https://techcrunch.com/2026/11/20/california-ag-subpoenas-nvidia-over-worries-about-huangs-ties-with-china/",
-      "summary": "\"The conduct of Nvidia and its former CEO raises bright red flags, including about the ways in which the company may have misled investors,\" California AG Rob Bonta said.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T13:21:11+00:00",
-      "score": 4
-    },
-    {
-      "id": "7121ba7c91",
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T10:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "9c652f409a",
-      "title": "The U.S. national cyber director is stepping down",
-      "url": "https://techcrunch.com/2026/11/20/the-u-s-national-cyber-director-is-stepping-down/",
-      "summary": "The news comes as businesses across the country report a flurry of technical outages, the causes of which are still unknown.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T09:14:19+00:00",
-      "score": 4
-    },
-    {
-      "id": "365824f94b",
-      "title": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-      "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
-      "summary": "Henrijs Dandzbergs dropped out of high school to join startup accelerator Y Combinator. With a new breed of missile, he wants to make killing as efficient as possible for the US and its military allies.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T07:00:00+00:00",
       "score": 4
     }
   ]
