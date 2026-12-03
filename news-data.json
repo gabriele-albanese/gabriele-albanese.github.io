@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-03T13:56:21.751060+00:00",
+  "updated": "2026-12-03T15:01:25.753669+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "eb32c0c1c3",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T14:20:33+00:00",
+      "score": 4
+    },
+    {
+      "id": "a0f109730c",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "2722e9d561",
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T14:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "649ac24641",
       "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
@@ -78,6 +111,17 @@
       "date": "03 Dec 2026",
       "timestamp": "2026-12-03T00:54:35+00:00",
       "score": 4
+    },
+    {
+      "id": "ef7ba46a07",
+      "title": "Not too big or too small: The Goldilocks level for rewiring government",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
+      "summary": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T00:00:00+00:00",
+      "score": 5
     },
     {
       "id": "f9c16bf31a",
@@ -2157,50 +2201,6 @@
       "date": "19 Nov 2026",
       "timestamp": "2026-11-19T23:37:56+00:00",
       "score": 5
-    },
-    {
-      "id": "c6fb6462cd",
-      "title": "Amazon fights the Delivery Protection Act with homepage banner, in-app pop-up",
-      "url": "https://arstechnica.com/tech-policy/2026/11/amazon-takes-its-fight-against-nyc-delivery-bill-to-shoppers-with-in-app-pop-up/",
-      "summary": "Amazon now uses its shopping platform for political purposes.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T22:16:37+00:00",
-      "score": 4
-    },
-    {
-      "id": "59959673c5",
-      "title": "What’s With All These Outages?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-whats-with-all-these-outages/",
-      "summary": "This week on “Uncanny Valley,” we discuss the outages that have swept digital life over the past week, where new money from Anthropic’s IPO is going, and the AI chip world post-Jensen Huang.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T21:57:01+00:00",
-      "score": 4
-    },
-    {
-      "id": "74e8068d10",
-      "title": "These tech outages are giving Y2K, AI agent style",
-      "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-      "summary": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T21:42:31+00:00",
-      "score": 5
-    },
-    {
-      "id": "7b9e1ba910",
-      "title": "The Jensen Huang Blast Radius Has Hit His Favorite Restaurants",
-      "url": "https://www.wired.com/story/jensen-huangs-favorite-restaurants-are-caught-up-in-his-scandals-too/",
-      "summary": "In Taiwan, some food vendors are distancing themselves from Nvidia’s former CEO. Others stand by him. “It’s not as if he killed someone or set something on fire,” says one shop owner.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "19 Nov 2026",
-      "timestamp": "2026-11-19T20:34:17+00:00",
-      "score": 4
     }
   ]
 }
