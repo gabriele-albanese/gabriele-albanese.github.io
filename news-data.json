@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-04T07:01:25.754879+00:00",
+  "updated": "2026-12-04T09:19:37.710848+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "faac7fe787",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T08:50:43+00:00",
+      "score": 5
+    },
     {
       "id": "6382ff5194",
       "title": "T. Rowe Price raises $880M for late-stage startups",
@@ -23,6 +34,17 @@
       "date": "04 Dec 2026",
       "timestamp": "2026-12-04T00:35:52+00:00",
       "score": 5
+    },
+    {
+      "id": "e58f28e727",
+      "title": "Heeding the call to serve: An interview with Doug Beck",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
+      "summary": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 6
     },
     {
       "id": "3fe4096117",
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "21 Nov 2026",
       "timestamp": "2026-11-21T04:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "87906802fa",
-      "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-      "url": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-      "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T22:16:51+00:00",
-      "score": 4
-    },
-    {
-      "id": "cc0a4dad65",
-      "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T19:53:41+00:00",
       "score": 4
     }
   ]
