@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-04T11:01:24.682416+00:00",
+  "updated": "2026-12-04T15:01:34.177753+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "059f8ebbea",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T14:14:01+00:00",
+      "score": 4
+    },
+    {
+      "id": "b4b8031ba6",
+      "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "summary": "Last month, I was watching news of  Anthropic’s initial public offering  with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general,",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T14:00:01+00:00",
+      "score": 6
+    },
+    {
+      "id": "2b8705319b",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T13:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "f4c0202f86",
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -2168,39 +2201,6 @@
       "date": "21 Nov 2026",
       "timestamp": "2026-11-21T22:12:41+00:00",
       "score": 4
-    },
-    {
-      "id": "6572e082b9",
-      "title": "A tale of two Nvidias",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "summary": "We got two very different pictures of Nvidia —  the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "21 Nov 2026",
-      "timestamp": "2026-11-21T21:07:42+00:00",
-      "score": 4
-    },
-    {
-      "id": "f9419135fc",
-      "title": "Here are the top AI agents that can live in your text messages",
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "21 Nov 2026",
-      "timestamp": "2026-11-21T17:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "6b65b8b30d",
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "21 Nov 2026",
-      "timestamp": "2026-11-21T16:00:00+00:00",
-      "score": 5
     }
   ]
 }
