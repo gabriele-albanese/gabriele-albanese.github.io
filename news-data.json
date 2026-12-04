@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-03T23:01:23.553245+00:00",
+  "updated": "2026-12-04T03:01:21.192928+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "6382ff5194",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T00:38:56+00:00",
+      "score": 5
+    },
+    {
+      "id": "99be11bca2",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T00:35:52+00:00",
+      "score": 5
+    },
+    {
+      "id": "3fe4096117",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "03 Dec 2026",
+      "timestamp": "2026-12-03T23:49:46+00:00",
+      "score": 4
+    },
     {
       "id": "cd75ee439b",
       "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
@@ -2167,39 +2200,6 @@
       "topic": "tech",
       "date": "20 Nov 2026",
       "timestamp": "2026-11-20T19:53:41+00:00",
-      "score": 4
-    },
-    {
-      "id": "8ebf90d0cb",
-      "title": "Jensen Huang’s ‘Lying’ Alarmed Nvidia Board Ahead of His Resignation",
-      "url": "https://www.wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation/",
-      "summary": "Amid allegations of multiple affairs, including with a direct report and an alleged Chinese intelligence asset, sources tell WIRED the Nvidia board’s main issue was the former CEO’s “lack of candor.”",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T19:52:21+00:00",
-      "score": 4
-    },
-    {
-      "id": "3f5a2dcba7",
-      "title": "Super-hot rock geothermal could end data center energy woes",
-      "url": "https://techcrunch.com/2026/11/20/super-hot-rock-geothermal-could-end-data-center-energy-woes/",
-      "summary": "A new wave of geothermal startups are betting that they can leapfrog today's leaders to deliver terawatts of electricity nearly anywhere.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T18:34:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "b865803896",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding.&#160; The report is an update ",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "20 Nov 2026",
-      "timestamp": "2026-11-20T18:15:15+00:00",
       "score": 4
     }
   ]
