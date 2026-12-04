@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-04T19:57:16.775051+00:00",
+  "updated": "2026-12-04T23:01:24.656898+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "48d0e0a6dc",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T22:52:03+00:00",
+      "score": 4
+    },
+    {
+      "id": "210120fbc3",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T22:14:15+00:00",
+      "score": 4
+    },
+    {
+      "id": "dd2258af7a",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T22:07:35+00:00",
+      "score": 4
+    },
+    {
+      "id": "f46bdc2e51",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T21:02:42+00:00",
+      "score": 4
+    },
+    {
+      "id": "c988f1852c",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T20:51:06+00:00",
+      "score": 4
+    },
+    {
+      "id": "9e21775dcc",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T20:37:49+00:00",
+      "score": 5
+    },
     {
       "id": "36c9e1ec49",
       "title": "Expanding AI access for California’s public servants",
@@ -111,6 +177,17 @@
       "date": "04 Dec 2026",
       "timestamp": "2026-12-04T00:35:52+00:00",
       "score": 5
+    },
+    {
+      "id": "58a5ac1b90",
+      "title": "Bridging the AI value gap",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+      "summary": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 4
     },
     {
       "id": "e58f28e727",
@@ -2123,83 +2200,6 @@
       "topic": "ai",
       "date": "23 Nov 2026",
       "timestamp": "2026-11-23T08:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a082949f03",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T08:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "ca5d392ce7",
-      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T01:25:53+00:00",
-      "score": 4
-    },
-    {
-      "id": "1b6e4a8a3c",
-      "title": "Rewiring GCC countries for AI: Realizing value in government",
-      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/rewiring-gcc-countries-for-ai-realizing-value-in-government",
-      "summary": "AI use is near universal in the Gulf Cooperation Council, but value creation has not kept pace. In the public sector, turning adoption into impact requires attention to delivery and sovereignty issues.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "772a602107",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "22 Nov 2026",
-      "timestamp": "2026-11-22T21:14:07+00:00",
-      "score": 4
-    },
-    {
-      "id": "e485a29793",
-      "title": "The best apps to make new friends right now",
-      "url": "https://techcrunch.com/2026/11/22/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "22 Nov 2026",
-      "timestamp": "2026-11-22T21:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "33c13f2054",
-      "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
-      "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
-      "summary": "Sherif Mansour on why PMs are thriving in the AI era, the artist PM advantage, and why juniors are your secret weapon now",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "22 Nov 2026",
-      "timestamp": "2026-11-22T13:31:53+00:00",
-      "score": 4
-    },
-    {
-      "id": "9315ed20f1",
-      "title": "Banks Have Had It Up to Here With Your AI Agent",
-      "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-      "summary": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "22 Nov 2026",
-      "timestamp": "2026-11-22T11:00:00+00:00",
       "score": 4
     }
   ]
