@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-04T23:01:24.656898+00:00",
+  "updated": "2026-12-05T03:01:19.480832+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "17f3daa48d",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "05 Dec 2026",
+      "timestamp": "2026-12-05T00:14:47+00:00",
+      "score": 4
+    },
     {
       "id": "48d0e0a6dc",
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -177,6 +188,17 @@
       "date": "04 Dec 2026",
       "timestamp": "2026-12-04T00:35:52+00:00",
       "score": 5
+    },
+    {
+      "id": "cb0c8bb2fd",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "04 Dec 2026",
+      "timestamp": "2026-12-04T00:00:00+00:00",
+      "score": 4
     },
     {
       "id": "58a5ac1b90",
@@ -2178,28 +2200,6 @@
       "topic": "ai",
       "date": "23 Nov 2026",
       "timestamp": "2026-11-23T11:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "b40c921e4d",
-      "title": "Inside Google’s Failure to Make Google Maps Work for Palestinians",
-      "url": "https://www.wired.com/story/inside-googles-failure-to-make-google-maps-work-for-palestinians/",
-      "summary": "One product manager made it his mission to accurately map Israeli checkpoints in the West Bank on the world’s most popular navigation app. Then the company undid his work.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T10:30:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "4201990503",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T08:00:00+00:00",
       "score": 4
     }
   ]
