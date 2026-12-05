@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-05T15:01:23.491443+00:00",
+  "updated": "2026-12-05T19:01:20.476567+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "61551e79c6",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "05 Dec 2026",
+      "timestamp": "2026-12-05T17:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "435db3f7d3",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "05 Dec 2026",
+      "timestamp": "2026-12-05T16:45:11+00:00",
+      "score": 4
+    },
+    {
+      "id": "5546d25f27",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "05 Dec 2026",
+      "timestamp": "2026-12-05T16:15:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "870ba9272c",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "05 Dec 2026",
+      "timestamp": "2026-12-05T09:00:00+00:00",
+      "score": 5
+    },
     {
       "id": "17f3daa48d",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -2156,50 +2200,6 @@
       "topic": "tech",
       "date": "23 Nov 2026",
       "timestamp": "2026-11-23T14:10:18+00:00",
-      "score": 4
-    },
-    {
-      "id": "e738500c33",
-      "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
-      "url": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
-      "summary": "What you will learn about:     How 3GPP standards from Release 15 to Release 19 built the foundation of NR-NTN, and why NTN extends 5G coverage to oceans, rural regions, and disaster zones.  How transparent and regenerative satellite payload architectures differ, and what each ch",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T14:08:53+00:00",
-      "score": 4
-    },
-    {
-      "id": "7539044b1b",
-      "title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
-      "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
-      "summary": "Watch now (31 mins) | &#127897;&#65039; Ankit Maheshwari (CTO, Innovaccer) walks me through the OpenClaw Jarvis he runs on a Mac Mini to clear every 1% annoyance in his life",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T13:04:43+00:00",
-      "score": 5
-    },
-    {
-      "id": "badeb77878",
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-      "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T12:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "855fe82a94",
-      "title": "Why using rocks for carbon removal could eventually reduce crop growth",
-      "url": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
-      "summary": "Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an effort to capture carbon from the air and",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T11:00:00+00:00",
       "score": 4
     }
   ]
