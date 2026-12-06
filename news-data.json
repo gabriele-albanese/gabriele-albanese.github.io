@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-06T15:01:18.515904+00:00",
+  "updated": "2026-12-06T19:01:17.754789+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "6f0bae459b",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "06 Dec 2026",
+      "timestamp": "2026-12-06T17:05:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "6fdaff1353",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "06 Dec 2026",
+      "timestamp": "2026-12-06T16:32:36+00:00",
+      "score": 6
+    },
     {
       "id": "943fa67d0e",
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
@@ -2179,28 +2201,6 @@
       "date": "23 Nov 2026",
       "timestamp": "2026-11-23T16:01:48+00:00",
       "score": 4
-    },
-    {
-      "id": "15da0cbca7",
-      "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-      "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T14:43:03+00:00",
-      "score": 5
-    },
-    {
-      "id": "87d5fd7eda",
-      "title": "Jensen Huang Is Back as Nvidia CEO",
-      "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-      "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T14:27:35+00:00",
-      "score": 5
     }
   ]
 }
