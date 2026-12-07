@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-07T17:39:48.138152+00:00",
+  "updated": "2026-12-07T19:01:22.575608+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "5ed21a2c20",
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T18:37:57+00:00",
+      "score": 4
+    },
     {
       "id": "274005d509",
       "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
@@ -110,6 +121,17 @@
       "topic": "tech",
       "date": "07 Dec 2026",
       "timestamp": "2026-12-07T11:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "3a6dcee7ed",
+      "title": "‘Guardrails before scale’ key to speed in agentic software development",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
+      "summary": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T00:00:00+00:00",
       "score": 4
     },
     {
@@ -2179,28 +2201,6 @@
       "date": "23 Nov 2026",
       "timestamp": "2026-11-23T23:07:49+00:00",
       "score": 4
-    },
-    {
-      "id": "fc410e023e",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T22:05:50+00:00",
-      "score": 7
-    },
-    {
-      "id": "a42ef673b6",
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T22:02:05+00:00",
-      "score": 5
     }
   ]
 }
