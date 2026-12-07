@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-07T15:01:22.744711+00:00",
+  "updated": "2026-12-07T17:39:48.138152+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "274005d509",
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T17:00:03+00:00",
+      "score": 4
+    },
+    {
+      "id": "d314292ae2",
+      "title": "Reddit tightens teens’ access to chat, mature content, and more",
+      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+      "summary": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T17:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "3fca0e1c00",
+      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+      "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T16:46:51+00:00",
+      "score": 4
+    },
+    {
+      "id": "eb83a6abd7",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T15:47:33+00:00",
+      "score": 5
+    },
     {
       "id": "87bbe3fe18",
       "title": "The New York Times is acquiring Letterboxd for $330M",
@@ -2156,50 +2200,6 @@
       "topic": "tech",
       "date": "23 Nov 2026",
       "timestamp": "2026-11-23T22:02:05+00:00",
-      "score": 5
-    },
-    {
-      "id": "2d09e6351c",
-      "title": "How to Win Big Betting on Jensen Huang? Listen to Trump",
-      "url": "https://www.wired.com/story/how-to-win-big-betting-on-jensen-huang-listen-to-trump/",
-      "summary": "Prediction market traders profited from the Nvidia CEO’s comeback by following the White House’s lead. “It’s 2026 and Trump is president, scandal schmandal,” says one winner.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T21:31:08+00:00",
-      "score": 4
-    },
-    {
-      "id": "4dc6c6490d",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T21:20:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "1f8997ce74",
-      "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-      "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-      "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T20:38:53+00:00",
-      "score": 4
-    },
-    {
-      "id": "26cdaf273c",
-      "title": "‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia",
-      "url": "https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/",
-      "summary": "Politicians on both sides of the aisle seem angry, agitated, and nonplussed by the return of Jensen Huang to Nvidia leadership less than two weeks after his ousting.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T19:31:41+00:00",
       "score": 5
     }
   ]
