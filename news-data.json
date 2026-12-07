@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-07T11:01:28.397419+00:00",
+  "updated": "2026-12-07T15:01:22.744711+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "87bbe3fe18",
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T14:35:25+00:00",
+      "score": 4
+    },
+    {
+      "id": "ed33ec441b",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist,",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T13:10:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "8c0438c718",
+      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "summary": "Watch now (41 mins) | &#127897;&#65039; Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+      "source": "Lenny's Newsletter",
+      "topic": "pm",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T13:02:54+00:00",
+      "score": 4
+    },
+    {
+      "id": "2f45aba390",
+      "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+      "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T12:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "df339cd043",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T11:21:08+00:00",
+      "score": 4
+    },
+    {
+      "id": "25b7e34a61",
+      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+      "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T11:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "62f4e484b5",
+      "title": "The new CPG growth equation: Global scale, local relevance",
+      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
+      "summary": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting global CPG companies on relevance. Learning from three types of local winners, and from one global CEO's perspective, can help incumbents fight back.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "07 Dec 2026",
+      "timestamp": "2026-12-07T00:00:00+00:00",
+      "score": 5
+    },
     {
       "id": "f8e458ce7b",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -2123,83 +2200,6 @@
       "topic": "tech",
       "date": "23 Nov 2026",
       "timestamp": "2026-11-23T19:31:41+00:00",
-      "score": 5
-    },
-    {
-      "id": "389c89635c",
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T19:14:46+00:00",
-      "score": 5
-    },
-    {
-      "id": "4eec8977b6",
-      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-      "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-      "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T18:12:22+00:00",
-      "score": 4
-    },
-    {
-      "id": "04558401fa",
-      "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-      "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-      "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T17:52:56+00:00",
-      "score": 4
-    },
-    {
-      "id": "e3357160a2",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. G",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T17:36:08+00:00",
-      "score": 5
-    },
-    {
-      "id": "c522f730f4",
-      "title": "Meta throws out its net-zero goal. Its competitors should be furious",
-      "url": "https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious/",
-      "summary": "Meta walked back its 2030 net zero goal in its 2026 sustainability report, a decision that could send ripples throughout the tech industry.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T17:13:45+00:00",
-      "score": 4
-    },
-    {
-      "id": "236394fc67",
-      "title": "Jensen Huang isn’t out of the woods yet",
-      "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-      "summary": "It’s safe to say no one expected this. Monday morning, Jensen Huang returned as CEO of Nvidia, after resigning the position following news of multiple affairs, including one with a subordinate and one with a woman tied to Chinese intelligence services. With so much of the AI indu",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T16:57:40+00:00",
-      "score": 4
-    },
-    {
-      "id": "383d3562e2",
-      "title": "CrowdStrike to acquire Zscaler for $44 billion",
-      "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
-      "summary": "The cybersecurity giant said that the deal to buy Zscaler, which provides zero-trust products to large enterprises, will better equip their customers to use AI agents.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "23 Nov 2026",
-      "timestamp": "2026-11-23T16:20:11+00:00",
       "score": 5
     }
   ]
