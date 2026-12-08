@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-08T07:01:20.752463+00:00",
+  "updated": "2026-12-08T11:01:28.623003+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "658230268b",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T11:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "48ca9f0251",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T08:53:06+00:00",
+      "score": 4
+    },
+    {
+      "id": "ce42cc6533",
+      "title": "More than machines: Building community on the gym floor",
+      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor",
+      "summary": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s taught him about keeping people engaged.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T00:00:00+00:00",
+      "score": 5
+    },
     {
       "id": "eddb971747",
       "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
@@ -2168,39 +2201,6 @@
       "date": "24 Nov 2026",
       "timestamp": "2026-11-24T15:15:16+00:00",
       "score": 6
-    },
-    {
-      "id": "2fb78c77dd",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T13:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "dad9742e3b",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T12:30:05+00:00",
-      "score": 4
-    },
-    {
-      "id": "827f211efc",
-      "title": "Election Deniers Despair Because Even Donald Trump Isn’t Buying What They’re Selling",
-      "url": "https://www.wired.com/story/election-deniers-despair-because-even-donald-trump-isnt-buying-what-theyre-selling/",
-      "summary": "In the wake of the overwhelming victory for Democrats in the midterm elections, Trump has broadly appeared to accept the results. His followers are devastated.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T10:30:00+00:00",
-      "score": 4
     }
   ]
 }
