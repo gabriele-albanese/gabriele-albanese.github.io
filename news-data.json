@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-08T11:01:28.623003+00:00",
+  "updated": "2026-12-08T15:01:24.216509+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "6c24fbb88e",
+      "title": "The management training you never got",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+      "source": "Lenny's Newsletter",
+      "topic": "pm",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T14:31:17+00:00",
+      "score": 4
+    },
+    {
+      "id": "2404700911",
+      "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+      "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T14:00:17+00:00",
+      "score": 4
+    },
+    {
+      "id": "2ff78601cf",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T14:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "ffd8ae8bac",
+      "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "summary": "Listen to this episode on:  Spotify  |  Apple Podcasts   In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level. This time, she&apos;s back with the start of an answer &#x2014; and it begins by admitting a popular beli",
+      "source": "Product Talk",
+      "topic": "pm",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "d135ff9b8a",
+      "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
+      "url": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
+      "summary": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T12:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "8fedaa246b",
+      "title": "Hinge’s CEO Wants You to Get Offline",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
+      "summary": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T11:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "71af16bc09",
+      "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
+      "url": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "summary": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T11:30:00+00:00",
+      "score": 4
+    },
     {
       "id": "658230268b",
       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -23,6 +100,17 @@
       "date": "08 Dec 2026",
       "timestamp": "2026-12-08T08:53:06+00:00",
       "score": 4
+    },
+    {
+      "id": "2c296e2903",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T05:00:00+00:00",
+      "score": 6
     },
     {
       "id": "ce42cc6533",
@@ -2113,94 +2201,6 @@
       "date": "24 Nov 2026",
       "timestamp": "2026-11-24T18:30:36+00:00",
       "score": 4
-    },
-    {
-      "id": "a2a320b8b1",
-      "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-      "url": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
-      "summary": "The reinstated Nvidia CEO acknowledged violating the company’s code of conduct and said he had made some “very serious personal mistakes.”",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T17:44:53+00:00",
-      "score": 4
-    },
-    {
-      "id": "513dfbf73e",
-      "title": "Electric truck startup Harbinger gets financing boost from Palmer Luckey’s bank",
-      "url": "https://techcrunch.com/2026/11/24/electric-truck-startup-harbinger-gets-financing-boost-from-palmer-luckeys-bank/",
-      "summary": "Harbinger has tapped Palmer Luckey's Erebor Bank as a new source of capital as the electric truck startup looks to diversify how it funds its growth.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T17:29:09+00:00",
-      "score": 4
-    },
-    {
-      "id": "6e7150d9ca",
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T17:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a5613aba9d",
-      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-      "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T16:10:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "b6d56875ce",
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T16:02:37+00:00",
-      "score": 5
-    },
-    {
-      "id": "3cb7380077",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "source": "Google AI Blog",
-      "topic": "ai",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T16:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "8b362bcfc1",
-      "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-      "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T16:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "ba625c17c5",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "24 Nov 2026",
-      "timestamp": "2026-11-24T15:15:16+00:00",
-      "score": 6
     }
   ]
 }
