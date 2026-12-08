@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-08T19:01:22.237167+00:00",
+  "updated": "2026-12-08T23:01:24.511098+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "da0e679282",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T22:54:27+00:00",
+      "score": 4
+    },
+    {
+      "id": "eb3ce7f471",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T20:32:13+00:00",
+      "score": 4
+    },
+    {
+      "id": "42d6fa384f",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T19:45:07+00:00",
+      "score": 5
+    },
+    {
+      "id": "e172e7165a",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T19:44:47+00:00",
+      "score": 5
+    },
+    {
+      "id": "87fce9454c",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T18:00:00+00:00",
+      "score": 5
+    },
     {
       "id": "433119fe0c",
       "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
@@ -221,6 +276,17 @@
       "date": "08 Dec 2026",
       "timestamp": "2026-12-08T05:00:00+00:00",
       "score": 6
+    },
+    {
+      "id": "1f12df5811",
+      "title": "Retail banking: Is remote advisory the key to keeping your customers?",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+      "summary": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "08 Dec 2026",
+      "timestamp": "2026-12-08T00:00:00+00:00",
+      "score": 4
     },
     {
       "id": "36b91b6fb9",
@@ -2134,72 +2200,6 @@
       "topic": "tech",
       "date": "25 Nov 2026",
       "timestamp": "2026-11-25T17:36:51+00:00",
-      "score": 4
-    },
-    {
-      "id": "0cb6067047",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T14:10:18+00:00",
-      "score": 4
-    },
-    {
-      "id": "4efa556b51",
-      "title": "The Download: AI swamping open records, and firefighting for permafrost",
-      "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors&#8217; interest in public records. Over the last few y",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T13:10:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "38c6ffe96a",
-      "title": "Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty",
-      "url": "https://techcrunch.com/2026/11/25/flipkart-ceo-kalyan-krishnamurthy-to-step-down-next-week-amid-ipo-uncertainty/",
-      "summary": "Flipkart's product and technology chief Balaji Thiagarajan will lead the company alongside its board until a successor is found.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T13:08:19+00:00",
-      "score": 4
-    },
-    {
-      "id": "e99e7b15b8",
-      "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
-      "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
-      "summary": "Watch now (32 mins) | &#127897;&#65039; My late-2026 How I AI bench: GPT-6.2 disappointed me, Opus 5.5 is my least annoying daily driver, and Gemini 4 Neon is now my top pick",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T13:04:21+00:00",
-      "score": 6
-    },
-    {
-      "id": "4621f767e4",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T13:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "c5eb6e0ca7",
-      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-      "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-      "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T11:30:00+00:00",
       "score": 4
     }
   ]
