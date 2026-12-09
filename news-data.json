@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-09T11:01:23.998677+00:00",
+  "updated": "2026-12-09T15:01:25.027085+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "1b0c74f533",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T14:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "0d1f4d294a",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process o",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T14:22:13+00:00",
+      "score": 4
+    },
+    {
+      "id": "07a18696ae",
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "url": "https://www.wired.com/review/amazon-bee-eclipse/",
+      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "d59558e8fe",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that ca",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T13:10:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "f75ea7359c",
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "summary": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "source": "Lenny's Newsletter",
+      "topic": "pm",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T13:02:44+00:00",
+      "score": 5
+    },
+    {
+      "id": "dcf932117b",
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T13:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "c8fb2233c7",
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T11:45:00+00:00",
+      "score": 4
+    },
     {
       "id": "a224b4b43f",
       "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
@@ -12,6 +89,17 @@
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T10:00:00+00:00",
       "score": 4
+    },
+    {
+      "id": "5a339dca2a",
+      "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
+      "url": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
+      "summary": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T00:00:00+00:00",
+      "score": 5
     },
     {
       "id": "7b2ca1b474",
@@ -2112,94 +2200,6 @@
       "topic": "tech",
       "date": "26 Nov 2026",
       "timestamp": "2026-11-26T20:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "cec1cc2055",
-      "title": "X finally gets parental controls after 20 years",
-      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-      "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "26 Nov 2026",
-      "timestamp": "2026-11-26T19:31:50+00:00",
-      "score": 4
-    },
-    {
-      "id": "ed1460477a",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "26 Nov 2026",
-      "timestamp": "2026-11-26T16:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "294694671f",
-      "title": "Here’s Everything You Can Do With With the New Gemini AI on Android Auto",
-      "url": "https://www.wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto/",
-      "summary": "Android Auto is now smarter than before, thanks to the addition of Gemini. You can navigate more easily and even bounce ideas off of it along the way.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "26 Nov 2026",
-      "timestamp": "2026-11-26T12:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a9159d8329",
-      "title": "Octopuses Use a Multi-Step Process to Squeeze Into Tiny Spaces",
-      "url": "https://www.wired.com/story/octopuses-use-a-multi-step-process-to-squeeze-into-tiny-spaces/",
-      "summary": "This flexible movement could potentially be applied to the design of soft robots that operate in confined spaces.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "26 Nov 2026",
-      "timestamp": "2026-11-26T10:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "68617ed988",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T20:03:27+00:00",
-      "score": 5
-    },
-    {
-      "id": "a897a1306a",
-      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-      "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-      "summary": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T19:54:32+00:00",
-      "score": 4
-    },
-    {
-      "id": "bac2d3e3f4",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T19:44:24+00:00",
-      "score": 5
-    },
-    {
-      "id": "346cdde741",
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "25 Nov 2026",
-      "timestamp": "2026-11-25T18:38:29+00:00",
       "score": 4
     }
   ]
