@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-09T19:30:22.392396+00:00",
+  "updated": "2026-12-09T23:01:25.724098+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "6c46f96f74",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T22:45:59+00:00",
+      "score": 4
+    },
+    {
+      "id": "2b63d57366",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T22:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "1b0fb1c74e",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T22:26:39+00:00",
+      "score": 4
+    },
+    {
+      "id": "417ee2cd32",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T22:19:32+00:00",
+      "score": 4
+    },
+    {
+      "id": "f9974f0c89",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T21:48:56+00:00",
+      "score": 4
+    },
+    {
+      "id": "fb9402ac21",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T21:17:22+00:00",
+      "score": 5
+    },
+    {
+      "id": "bb3636459e",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T21:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "e812542416",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T20:04:30+00:00",
+      "score": 4
+    },
+    {
+      "id": "6985dfa9a8",
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T19:45:00+00:00",
+      "score": 5
+    },
     {
       "id": "7e0a2d0f04",
       "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
@@ -33,6 +132,17 @@
       "topic": "tech",
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T19:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "0eb598ac65",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T18:00:00+00:00",
       "score": 5
     },
     {
@@ -187,6 +297,17 @@
       "topic": "tech",
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T10:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "9194c86a08",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T09:00:00+00:00",
       "score": 4
     },
     {
@@ -2080,127 +2201,6 @@
       "date": "30 Nov 2026",
       "timestamp": "2026-11-30T13:00:00+00:00",
       "score": 5
-    },
-    {
-      "id": "918119b97d",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T08:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "4e99ff06ae",
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T08:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "dd1bfc404b",
-      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T07:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "a7cf6815d7",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "6135b1f2ea",
-      "title": "Executive brief: How Ohio can play to win in the next economy",
-      "url": "https://www.mckinsey.com/industries/social-sector/our-insights/executive-brief-how-ohio-can-play-to-win-in-the-next-economy",
-      "summary": "Ohio is the best state for business in the United States. Carving a path to continued leadership and sustainable prosperity in the rapidly evolving next economy demands bold action.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T00:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "cd8322d569",
-      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
-      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
-      "summary": "Working with McKinsey, UK infrastructure services company M Group redesigned its operating model to improve productivity, service quality, and scalability. By standardizing operational support while preserving local flexibility, the company is delivering better outcomes for clien",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "84c409f3f8",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "944f2102ad",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "29 Nov 2026",
-      "timestamp": "2026-11-29T21:54:57+00:00",
-      "score": 4
-    },
-    {
-      "id": "ad01a40ad3",
-      "title": "Is the newsletter business slowing down?",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "29 Nov 2026",
-      "timestamp": "2026-11-29T20:20:12+00:00",
-      "score": 4
-    },
-    {
-      "id": "d4abf72642",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "29 Nov 2026",
-      "timestamp": "2026-11-29T19:46:59+00:00",
-      "score": 4
-    },
-    {
-      "id": "c2f6c62ea5",
-      "title": "Meet the Product Coalition agents",
-      "url": "https://www.productcoalition.com/p/meet-the-product-coalition-agents",
-      "summary": "Real work, every day. A small team of AI agents helps run the publication, the podcast and the community.",
-      "source": "Product Coalition",
-      "topic": "pm",
-      "date": "29 Nov 2026",
-      "timestamp": "2026-11-29T13:20:21+00:00",
-      "score": 4
     }
   ]
 }
