@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-10T11:41:59.984028+00:00",
+  "updated": "2026-12-10T15:01:33.838204+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "52ae5c8c91",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T14:58:02+00:00",
+      "score": 4
+    },
+    {
+      "id": "849ecc6332",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "e0ee791104",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T14:00:00+00:00",
+      "score": 6
+    },
+    {
+      "id": "4ad2ac182c",
+      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+      "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+      "summary": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "29a7c1d538",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "ad2b6a1baa",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T13:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "1385b8c1e9",
       "title": "The EV transition is coming. What happens to gas stations?",
@@ -44,6 +110,17 @@
       "topic": "tech",
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T06:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "d686fa6a78",
+      "title": "Why OpenAI’s chief economist is bullish on humans",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
+      "summary": "Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T00:00:00+00:00",
       "score": 4
     },
     {
@@ -2123,83 +2200,6 @@
       "topic": "tech",
       "date": "30 Nov 2026",
       "timestamp": "2026-11-30T20:59:55+00:00",
-      "score": 4
-    },
-    {
-      "id": "73ffbd7264",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T20:13:36+00:00",
-      "score": 4
-    },
-    {
-      "id": "acd6906d6a",
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T20:09:28+00:00",
-      "score": 4
-    },
-    {
-      "id": "f8eefe69f8",
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T19:14:57+00:00",
-      "score": 4
-    },
-    {
-      "id": "b4816ca86c",
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T18:02:03+00:00",
-      "score": 4
-    },
-    {
-      "id": "9f6621ea50",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T17:22:08+00:00",
-      "score": 5
-    },
-    {
-      "id": "7304733235",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "source": "Google AI Blog",
-      "topic": "ai",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T17:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "131a2d558a",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factori",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T16:40:30+00:00",
       "score": 4
     }
   ]
