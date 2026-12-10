@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-10T15:01:33.838204+00:00",
+  "updated": "2026-12-10T19:01:27.757389+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "46ba075175",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T18:49:39+00:00",
+      "score": 4
+    },
+    {
+      "id": "ebd8d2082b",
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T18:38:50+00:00",
+      "score": 4
+    },
+    {
+      "id": "b312d3bc04",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T17:25:57+00:00",
+      "score": 4
+    },
+    {
+      "id": "7597da8102",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T17:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "186609de09",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T16:39:55+00:00",
+      "score": 4
+    },
+    {
+      "id": "f6fe82df2e",
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T16:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "59ca0fa6d2",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T16:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "39f82e3d7b",
+      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+      "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T15:15:14+00:00",
+      "score": 4
+    },
+    {
+      "id": "eb02142806",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T15:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "412dccaf82",
+      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T15:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "52ae5c8c91",
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
@@ -2091,116 +2201,6 @@
       "date": "01 Dec 2026",
       "timestamp": "2026-12-01T13:00:00+00:00",
       "score": 6
-    },
-    {
-      "id": "1dc831bda6",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T12:00:00+00:00",
-      "score": 6
-    },
-    {
-      "id": "36226fa235",
-      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
-      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T10:30:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "3525699842",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news comes after days of speculation among AI and security researchers about a “bombshell",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T10:25:16+00:00",
-      "score": 4
-    },
-    {
-      "id": "8db21c52b2",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T08:30:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "4c7465e3d9",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T08:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "9e95cbc0d1",
-      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-      "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T06:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "2094d0e958",
-      "title": "Agentic supply chain: A new operating model for a volatile world",
-      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
-      "summary": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "b3f84be7b6",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T22:19:21+00:00",
-      "score": 4
-    },
-    {
-      "id": "c6ad674486",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T21:17:40+00:00",
-      "score": 5
-    },
-    {
-      "id": "8e4078ff41",
-      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T20:59:55+00:00",
-      "score": 4
     }
   ]
 }
