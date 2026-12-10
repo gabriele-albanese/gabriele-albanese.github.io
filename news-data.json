@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-10T03:01:22.933907+00:00",
+  "updated": "2026-12-10T07:01:28.974556+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "da2928c842",
+      "title": "Factor Promo Code: 50% Off Off Meal Prep",
+      "url": "https://www.wired.com/story/factor-promo-code/",
+      "summary": "Make meal prep easier for any dietary need while enjoying great savings with our hand-picked Factor discount codes this December 2026.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T06:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "dc35ce9cfa",
+      "title": "The future of marketing: Unlocking enterprise growth with AI",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+      "summary": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T00:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "28a3cd87ae",
+      "title": "Business value and disruption from AI",
+      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+      "summary": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T00:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "6c46f96f74",
       "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
@@ -2168,39 +2201,6 @@
       "date": "30 Nov 2026",
       "timestamp": "2026-11-30T14:23:06+00:00",
       "score": 4
-    },
-    {
-      "id": "ef1e405a4f",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T14:11:43+00:00",
-      "score": 4
-    },
-    {
-      "id": "e602586114",
-      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-      "summary": "Listen now | &#127897;&#65039; Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T13:04:13+00:00",
-      "score": 5
-    },
-    {
-      "id": "bfff920f04",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "30 Nov 2026",
-      "timestamp": "2026-11-30T13:00:00+00:00",
-      "score": 5
     }
   ]
 }
