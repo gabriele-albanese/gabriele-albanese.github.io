@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-10T19:01:27.757389+00:00",
+  "updated": "2026-12-10T23:01:22.790974+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "78c409ba49",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T22:31:22+00:00",
+      "score": 4
+    },
+    {
+      "id": "638705bf05",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T22:26:15+00:00",
+      "score": 4
+    },
+    {
+      "id": "136128ebb1",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T21:20:03+00:00",
+      "score": 4
+    },
+    {
+      "id": "f4c869962c",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T21:09:39+00:00",
+      "score": 4
+    },
+    {
+      "id": "9382b45c13",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T19:48:22+00:00",
+      "score": 4
+    },
     {
       "id": "46ba075175",
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
@@ -179,6 +234,17 @@
       "score": 4
     },
     {
+      "id": "ba319ed3d5",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T12:00:00+00:00",
+      "score": 4
+    },
+    {
       "id": "1385b8c1e9",
       "title": "The EV transition is coming. What happens to gas stations?",
       "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
@@ -188,6 +254,28 @@
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T11:00:00+00:00",
       "score": 4
+    },
+    {
+      "id": "0f5a079cb6",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhar",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T10:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "35b2e1ca87",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "10 Dec 2026",
+      "timestamp": "2026-12-10T08:00:00+00:00",
+      "score": 5
     },
     {
       "id": "02e07167b1",
@@ -2113,94 +2201,6 @@
       "date": "01 Dec 2026",
       "timestamp": "2026-12-01T15:10:22+00:00",
       "score": 4
-    },
-    {
-      "id": "9dffb15a4c",
-      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-      "url": "https://spectrum.ieee.org/erector-set-inventor",
-      "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other ",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T15:00:01+00:00",
-      "score": 4
-    },
-    {
-      "id": "3a73377aa4",
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T15:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "75d9f00565",
-      "title": "Be brief. Be brilliant. Be gone.",
-      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-      "summary": "How to communicate effectively to executives in high-stakes situations",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T14:03:50+00:00",
-      "score": 4
-    },
-    {
-      "id": "0e829b8269",
-      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-      "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
-      "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&amp;T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel   Neuromancer   gave us language ",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T14:00:01+00:00",
-      "score": 4
-    },
-    {
-      "id": "04560deccd",
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T14:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "e0dd88e234",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T14:00:00+00:00",
-      "score": 6
-    },
-    {
-      "id": "3b564a1fc6",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new f",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T13:10:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a2ed34448d",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T13:00:00+00:00",
-      "score": 6
     }
   ]
 }
