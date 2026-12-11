@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-11T04:50:57.685619+00:00",
+  "updated": "2026-12-11T07:01:27.539032+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "16fc08b60d",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T06:13:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "aa315854d4",
+      "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+      "url": "https://www.wired.com/story/airdoctor-coupon-code/",
+      "summary": "Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T06:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "8ac69085b7",
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "01 Dec 2026",
       "timestamp": "2026-12-01T17:45:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "e2773df905",
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T17:35:16+00:00",
-      "score": 4
-    },
-    {
-      "id": "a9a14baf83",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T16:30:00+00:00",
       "score": 5
     }
   ]
