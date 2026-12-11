@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-11T11:01:30.839941+00:00",
+  "updated": "2026-12-11T15:01:25.225047+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "2f6290b253",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it mi",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T13:10:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "b0bbc69765",
+      "title": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "summary": "This    story    was originally published by    Tech Policy Press   .   Last year,  Character.AI   asked  a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its cha",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T13:06:01+00:00",
+      "score": 4
+    },
     {
       "id": "752b5aac0e",
       "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
@@ -2179,28 +2201,6 @@
       "date": "01 Dec 2026",
       "timestamp": "2026-12-01T19:17:08+00:00",
       "score": 4
-    },
-    {
-      "id": "fdd770edc1",
-      "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
-      "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
-      "summary": "IEEE  is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes.  Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T19:00:01+00:00",
-      "score": 4
-    },
-    {
-      "id": "756cb3c097",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T18:59:25+00:00",
-      "score": 6
     }
   ]
 }
