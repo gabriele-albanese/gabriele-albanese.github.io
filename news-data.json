@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-11T15:01:25.225047+00:00",
+  "updated": "2026-12-11T19:01:24.454745+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "bb58d938e8",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T18:35:40+00:00",
+      "score": 4
+    },
+    {
+      "id": "6337ac7037",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T18:23:07+00:00",
+      "score": 4
+    },
+    {
+      "id": "741d6d55d7",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T16:10:27+00:00",
+      "score": 4
+    },
     {
       "id": "2f6290b253",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
@@ -77,6 +110,39 @@
       "topic": "tech",
       "date": "11 Dec 2026",
       "timestamp": "2026-12-11T00:00:13+00:00",
+      "score": 4
+    },
+    {
+      "id": "0dc7658707",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T00:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "2b5aae1dd5",
+      "title": "Supply chain resilience in a semiconductor-powered world",
+      "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
+      "summary": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T00:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "3f5e0f4799",
+      "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
+      "summary": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T00:00:00+00:00",
       "score": 4
     },
     {
@@ -737,6 +803,17 @@
       "topic": "ai",
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T09:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "a9532fb585",
+      "title": "‘You can’t outwork this job’: Nitin Nohria on the reality of being CEO",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/you-cant-outwork-this-job-nitin-nohria-on-the-reality-of-being-ceo",
+      "summary": "The former dean of Harvard Business School shares several disciplines for finding success at the top, including firing yourself every three years and writing your retirement speech on day one.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "09 Dec 2026",
+      "timestamp": "2026-12-09T00:00:00+00:00",
       "score": 4
     },
     {
@@ -2123,83 +2200,6 @@
       "topic": "ai",
       "date": "02 Dec 2026",
       "timestamp": "2026-12-02T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "cda41b6935",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a9ce47e4af",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "ae7a006311",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T23:45:58+00:00",
-      "score": 4
-    },
-    {
-      "id": "76e1742b8c",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T23:25:16+00:00",
-      "score": 5
-    },
-    {
-      "id": "4dc1d6527b",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T21:21:29+00:00",
-      "score": 4
-    },
-    {
-      "id": "b466a9b596",
-      "title": "AI data startup Eon raises $250M at $7B valuation",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T19:38:52+00:00",
-      "score": 4
-    },
-    {
-      "id": "acebe20627",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T19:17:08+00:00",
       "score": 4
     }
   ]
