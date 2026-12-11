@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-11T07:01:27.539032+00:00",
+  "updated": "2026-12-11T11:01:30.839941+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "752b5aac0e",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to i",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T10:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "e3da2b1cc7",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T07:41:20+00:00",
+      "score": 5
+    },
     {
       "id": "16fc08b60d",
       "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
@@ -2179,28 +2201,6 @@
       "date": "01 Dec 2026",
       "timestamp": "2026-12-01T18:59:25+00:00",
       "score": 6
-    },
-    {
-      "id": "715de0956d",
-      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T18:40:54+00:00",
-      "score": 4
-    },
-    {
-      "id": "0d34e84f0c",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "01 Dec 2026",
-      "timestamp": "2026-12-01T17:45:00+00:00",
-      "score": 5
     }
   ]
 }
