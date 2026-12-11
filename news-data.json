@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-11T19:01:24.454745+00:00",
+  "updated": "2026-12-11T22:30:41.373989+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "71c0b60542",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T21:21:37+00:00",
+      "score": 4
+    },
+    {
+      "id": "40d996df4f",
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "summary": "Watch now (34 mins) | &#127897;&#65039; My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "source": "Lenny's Newsletter",
+      "topic": "pm",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T19:15:38+00:00",
+      "score": 5
+    },
+    {
+      "id": "6191f11af3",
+      "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+      "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+      "summary": "Since its launch in 2009,  IEEE Smart Village  (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the  IEEE Foundation .  ISV functions as a seed fund and incu",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T19:00:01+00:00",
+      "score": 4
+    },
+    {
+      "id": "041adb5543",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T19:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "bb58d938e8",
       "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
@@ -110,6 +154,17 @@
       "topic": "tech",
       "date": "11 Dec 2026",
       "timestamp": "2026-12-11T00:00:13+00:00",
+      "score": 4
+    },
+    {
+      "id": "9c9e4e9147",
+      "title": "Scaling agentic AI across the healthcare revenue cycle",
+      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
+      "summary": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "11 Dec 2026",
+      "timestamp": "2026-12-11T00:00:00+00:00",
       "score": 4
     },
     {
@@ -2145,61 +2200,6 @@
       "topic": "tech",
       "date": "02 Dec 2026",
       "timestamp": "2026-12-02T11:30:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "2629816860",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI ",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T10:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "02d82fd4f8",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T08:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "5cddc5cd0a",
-      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T07:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "395ef68e91",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T01:05:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "681a0ed628",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T00:00:00+00:00",
       "score": 4
     }
   ]
