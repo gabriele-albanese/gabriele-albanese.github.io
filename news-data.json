@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-13T11:01:28.688433+00:00",
+  "updated": "2026-12-13T15:01:18.328140+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "c9bf666b5b",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, &#8220;dancing bearware,&#8221; and the two things every great product team does",
+      "source": "Lenny's Newsletter",
+      "topic": "pm",
+      "date": "13 Dec 2026",
+      "timestamp": "2026-12-13T13:31:59+00:00",
+      "score": 4
+    },
+    {
+      "id": "587b8e81f3",
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "url": "https://www.wired.com/review/rocco-essential-fridge/",
+      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "13 Dec 2026",
+      "timestamp": "2026-12-13T12:04:00+00:00",
+      "score": 4
+    },
     {
       "id": "a0075ef574",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -2179,28 +2201,6 @@
       "date": "02 Dec 2026",
       "timestamp": "2026-12-02T18:35:45+00:00",
       "score": 5
-    },
-    {
-      "id": "8feca21a5b",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T17:02:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "95747d090b",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T16:55:23+00:00",
-      "score": 4
     }
   ]
 }
