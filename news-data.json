@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-13T19:01:25.434000+00:00",
+  "updated": "2026-12-13T23:01:20.033561+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "4c30be39fa",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "13 Dec 2026",
+      "timestamp": "2026-12-13T21:51:05+00:00",
+      "score": 4
+    },
+    {
+      "id": "c5be1bd98f",
+      "title": "The best apps to make new friends right now",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "13 Dec 2026",
+      "timestamp": "2026-12-13T20:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "aed9de7eb9",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "13 Dec 2026",
+      "timestamp": "2026-12-13T19:33:17+00:00",
+      "score": 5
+    },
     {
       "id": "91002a1934",
       "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
@@ -2167,39 +2200,6 @@
       "topic": "tech",
       "date": "02 Dec 2026",
       "timestamp": "2026-12-02T19:39:10+00:00",
-      "score": 4
-    },
-    {
-      "id": "bbb6e23baa",
-      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-      "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
-      "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T19:33:33+00:00",
-      "score": 4
-    },
-    {
-      "id": "92366e634e",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T19:21:36+00:00",
-      "score": 4
-    },
-    {
-      "id": "7298ca9694",
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T19:08:06+00:00",
       "score": 4
     }
   ]
