@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-14T19:01:22.973734+00:00",
+  "updated": "2026-12-14T23:01:21.356468+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "7b0f16118b",
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T21:00:25+00:00",
+      "score": 4
+    },
+    {
+      "id": "cd24a81434",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T20:41:52+00:00",
+      "score": 4
+    },
     {
       "id": "384a148c8c",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -14,6 +36,39 @@
       "score": 4
     },
     {
+      "id": "7fe9354fb1",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T19:38:11+00:00",
+      "score": 4
+    },
+    {
+      "id": "2f9753639c",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T19:20:57+00:00",
+      "score": 4
+    },
+    {
+      "id": "2d00490f72",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T19:13:47+00:00",
+      "score": 5
+    },
+    {
       "id": "462d659d4d",
       "title": "The AI clone economy",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
@@ -22,6 +77,28 @@
       "topic": "ai",
       "date": "14 Dec 2026",
       "timestamp": "2026-12-14T18:07:49+00:00",
+      "score": 4
+    },
+    {
+      "id": "7f95edc1fb",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T18:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "6ed95464f4",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T18:00:00+00:00",
       "score": 4
     },
     {
@@ -2124,83 +2201,6 @@
       "date": "03 Dec 2026",
       "timestamp": "2026-12-03T16:27:49+00:00",
       "score": 4
-    },
-    {
-      "id": "01e51e2d67",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T15:48:02+00:00",
-      "score": 4
-    },
-    {
-      "id": "7dba59d335",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T15:17:42+00:00",
-      "score": 4
-    },
-    {
-      "id": "eb32c0c1c3",
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T14:20:33+00:00",
-      "score": 4
-    },
-    {
-      "id": "a0f109730c",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T14:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "2722e9d561",
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T14:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "649ac24641",
-      "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
-      "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
-      "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T13:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "721e646c08",
-      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-      "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T12:00:00+00:00",
-      "score": 5
     }
   ]
 }
