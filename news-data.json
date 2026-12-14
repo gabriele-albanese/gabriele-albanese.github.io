@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-14T11:01:27.159916+00:00",
+  "updated": "2026-12-14T15:01:27.678322+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "38762b8952",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year f",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T13:10:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "edf8a69333",
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T11:30:00+00:00",
+      "score": 4
+    },
     {
       "id": "1b9ca41ad2",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -12,6 +34,17 @@
       "date": "14 Dec 2026",
       "timestamp": "2026-12-14T10:00:00+00:00",
       "score": 5
+    },
+    {
+      "id": "7c9c219d22",
+      "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
+      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
+      "summary": "Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of continuous learning and unabashed creativity leads to better ideas and patient outcomes.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T00:00:00+00:00",
+      "score": 4
     },
     {
       "id": "3815c2e1f7",
@@ -2167,39 +2200,6 @@
       "topic": "tech",
       "date": "02 Dec 2026",
       "timestamp": "2026-12-02T21:59:12+00:00",
-      "score": 4
-    },
-    {
-      "id": "c0649df240",
-      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "summary": "The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T21:42:03+00:00",
-      "score": 4
-    },
-    {
-      "id": "83f7513e74",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T20:46:53+00:00",
-      "score": 4
-    },
-    {
-      "id": "2851f03346",
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T20:35:19+00:00",
       "score": 4
     }
   ]
