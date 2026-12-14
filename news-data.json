@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-14T15:01:27.678322+00:00",
+  "updated": "2026-12-14T19:01:22.973734+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "384a148c8c",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T20:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "462d659d4d",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), ",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T18:07:49+00:00",
+      "score": 4
+    },
+    {
+      "id": "de36f02c24",
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T17:55:49+00:00",
+      "score": 4
+    },
+    {
+      "id": "83a66f8f53",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T17:01:57+00:00",
+      "score": 5
+    },
+    {
+      "id": "73e45a5a3a",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T17:00:04+00:00",
+      "score": 4
+    },
+    {
+      "id": "a9a887eaf7",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup K",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T17:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "84738908e4",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T17:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "0c6e4b94e0",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T16:42:43+00:00",
+      "score": 4
+    },
+    {
+      "id": "51a819c4ee",
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+      "source": "Lenny's Newsletter",
+      "topic": "pm",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T16:01:57+00:00",
+      "score": 4
+    },
     {
       "id": "38762b8952",
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
@@ -2102,105 +2201,6 @@
       "date": "03 Dec 2026",
       "timestamp": "2026-12-03T12:00:00+00:00",
       "score": 5
-    },
-    {
-      "id": "f7b05762ad",
-      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
-      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
-      "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T11:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "9c38e38754",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T10:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "7dabbf0448",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T02:10:36+00:00",
-      "score": 4
-    },
-    {
-      "id": "b3ee99b404",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T01:44:59+00:00",
-      "score": 4
-    },
-    {
-      "id": "39222ca50f",
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "summary": "The test unfolded several hundred miles above Earth in late October.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T00:54:35+00:00",
-      "score": 4
-    },
-    {
-      "id": "0af1d29c51",
-      "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
-      "summary": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "ef7ba46a07",
-      "title": "Not too big or too small: The Goldilocks level for rewiring government",
-      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
-      "summary": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T00:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "f9c16bf31a",
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "77822750c6",
-      "title": "Our 24 favorite Michael Caine performances",
-      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "02 Dec 2026",
-      "timestamp": "2026-12-02T21:59:12+00:00",
-      "score": 4
     }
   ]
 }
