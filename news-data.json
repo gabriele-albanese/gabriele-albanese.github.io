@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-15T07:01:21.242711+00:00",
+  "updated": "2026-12-15T11:01:06.086134+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "69bdc4326a",
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "ee5b554287",
       "title": "AI in the Australian for-purpose sector: How to pilot safely",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "03 Dec 2026",
       "timestamp": "2026-12-03T19:52:11+00:00",
-      "score": 4
-    },
-    {
-      "id": "d93e55103b",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "source": "Google AI Blog",
-      "topic": "ai",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T18:00:00+00:00",
       "score": 4
     }
   ]
