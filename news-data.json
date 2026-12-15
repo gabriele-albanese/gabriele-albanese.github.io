@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-15T11:01:06.086134+00:00",
+  "updated": "2026-12-15T15:01:10.684051+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "63522c0620",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T14:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "fb02ff7a79",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cof",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T13:10:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "999a324f9d",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T12:41:58+00:00",
+      "score": 4
+    },
+    {
+      "id": "ae1f1a8773",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T12:24:20+00:00",
+      "score": 4
+    },
     {
       "id": "69bdc4326a",
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
@@ -11,6 +55,28 @@
       "topic": "tech",
       "date": "15 Dec 2026",
       "timestamp": "2026-12-15T10:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "46831f671b",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "summary": "This article is brought to you by  TARSBOT .   For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. Howeve",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T09:00:02+00:00",
+      "score": 5
+    },
+    {
+      "id": "59b3a083ab",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T06:00:00+00:00",
       "score": 4
     },
     {
@@ -2134,72 +2200,6 @@
       "topic": "tech",
       "date": "03 Dec 2026",
       "timestamp": "2026-12-03T23:49:46+00:00",
-      "score": 4
-    },
-    {
-      "id": "cd75ee439b",
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T22:46:02+00:00",
-      "score": 4
-    },
-    {
-      "id": "2304f41693",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T22:22:38+00:00",
-      "score": 5
-    },
-    {
-      "id": "3147e17d5a",
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T22:13:08+00:00",
-      "score": 4
-    },
-    {
-      "id": "0038f9361e",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T21:38:30+00:00",
-      "score": 4
-    },
-    {
-      "id": "f5cc41b0b1",
-      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
-      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T21:35:43+00:00",
-      "score": 5
-    },
-    {
-      "id": "fb633faa87",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T19:52:11+00:00",
       "score": 4
     }
   ]
