@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-15T15:01:10.684051+00:00",
+  "updated": "2026-12-15T17:11:19.415020+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "a01113f3c1",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T16:50:53+00:00",
+      "score": 4
+    },
+    {
+      "id": "6406bb60e5",
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T16:07:47+00:00",
+      "score": 4
+    },
     {
       "id": "63522c0620",
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -2178,28 +2200,6 @@
       "topic": "business",
       "date": "04 Dec 2026",
       "timestamp": "2026-12-04T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "e58f28e727",
-      "title": "Heeding the call to serve: An interview with Doug Beck",
-      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
-      "summary": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "04 Dec 2026",
-      "timestamp": "2026-12-04T00:00:00+00:00",
-      "score": 6
-    },
-    {
-      "id": "3fe4096117",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T23:49:46+00:00",
       "score": 4
     }
   ]
