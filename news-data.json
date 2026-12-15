@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-15T17:11:19.415020+00:00",
+  "updated": "2026-12-15T19:01:01.306016+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "d270f1b1fe",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T18:00:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "2c8b162219",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T17:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "b7b1f188ad",
+      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T17:24:20+00:00",
+      "score": 4
+    },
     {
       "id": "a01113f3c1",
       "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
@@ -91,6 +124,17 @@
       "score": 5
     },
     {
+      "id": "d059abd9c0",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T08:00:00+00:00",
+      "score": 4
+    },
+    {
       "id": "59b3a083ab",
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
@@ -99,6 +143,17 @@
       "topic": "ai",
       "date": "15 Dec 2026",
       "timestamp": "2026-12-15T06:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "5750ba394f",
+      "title": "The trust imperative: Getting AI-era financial metrics right",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
+      "summary": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T00:00:00+00:00",
       "score": 4
     },
     {
@@ -2145,61 +2200,6 @@
       "topic": "tech",
       "date": "04 Dec 2026",
       "timestamp": "2026-12-04T10:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "faac7fe787",
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "04 Dec 2026",
-      "timestamp": "2026-12-04T08:50:43+00:00",
-      "score": 5
-    },
-    {
-      "id": "6382ff5194",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "04 Dec 2026",
-      "timestamp": "2026-12-04T00:38:56+00:00",
-      "score": 5
-    },
-    {
-      "id": "99be11bca2",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "04 Dec 2026",
-      "timestamp": "2026-12-04T00:35:52+00:00",
-      "score": 5
-    },
-    {
-      "id": "cb0c8bb2fd",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "04 Dec 2026",
-      "timestamp": "2026-12-04T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "58a5ac1b90",
-      "title": "Bridging the AI value gap",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
-      "summary": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "04 Dec 2026",
-      "timestamp": "2026-12-04T00:00:00+00:00",
       "score": 4
     }
   ]
