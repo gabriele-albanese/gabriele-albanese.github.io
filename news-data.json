@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-14T23:38:12.859985+00:00",
+  "updated": "2026-12-15T03:01:26.861427+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "ee5b554287",
+      "title": "AI in the Australian for-purpose sector: How to pilot safely",
+      "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
+      "summary": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
+      "source": "McKinsey",
+      "topic": "business",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T00:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "59b614b3f2",
+      "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+      "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+      "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "14 Dec 2026",
+      "timestamp": "2026-12-14T23:36:08+00:00",
+      "score": 4
+    },
     {
       "id": "7b0f16118b",
       "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
@@ -2178,28 +2200,6 @@
       "topic": "ai",
       "date": "03 Dec 2026",
       "timestamp": "2026-12-03T18:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a1ba9a8e17",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T17:36:34+00:00",
-      "score": 4
-    },
-    {
-      "id": "810162d612",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "03 Dec 2026",
-      "timestamp": "2026-12-03T16:40:08+00:00",
       "score": 4
     }
   ]
