@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-16T15:01:02.584192+00:00",
+  "updated": "2026-12-16T19:01:03.002113+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "8417003bea",
+      "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "16 Dec 2026",
+      "timestamp": "2026-12-16T18:47:34+00:00",
+      "score": 5
+    },
+    {
+      "id": "30425e32d4",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "16 Dec 2026",
+      "timestamp": "2026-12-16T18:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "a8235e3a72",
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "16 Dec 2026",
+      "timestamp": "2026-12-16T17:17:57+00:00",
+      "score": 4
+    },
+    {
+      "id": "cc6d3e1dfc",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "16 Dec 2026",
+      "timestamp": "2026-12-16T16:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "63e7626a47",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "16 Dec 2026",
+      "timestamp": "2026-12-16T15:54:58+00:00",
+      "score": 4
+    },
+    {
+      "id": "54d27756ea",
+      "title": "Orange Collective has a new playbook for AI-native venture capital",
+      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "16 Dec 2026",
+      "timestamp": "2026-12-16T15:15:05+00:00",
+      "score": 4
+    },
+    {
+      "id": "6bbab56b74",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "16 Dec 2026",
+      "timestamp": "2026-12-16T15:14:56+00:00",
+      "score": 4
+    },
     {
       "id": "088e1189e3",
       "title": "Everyone's pivoting to military space—except this deep space startup",
@@ -2123,83 +2200,6 @@
       "topic": "tech",
       "date": "07 Dec 2026",
       "timestamp": "2026-12-07T11:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "5cd0e68292",
-      "title": "2026: Overall top ten insights",
-      "url": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-insights",
-      "summary": "McKinsey’s most-read insights of 2026 reveal where AI creates real value—and how leadership adapted to make it happen.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "07 Dec 2026",
-      "timestamp": "2026-12-07T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "3a6dcee7ed",
-      "title": "‘Guardrails before scale’ key to speed in agentic software development",
-      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
-      "summary": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "07 Dec 2026",
-      "timestamp": "2026-12-07T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "62f4e484b5",
-      "title": "The new CPG growth equation: Global scale, local relevance",
-      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
-      "summary": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting global CPG companies on relevance. Learning from three types of local winners, and from one global CEO's perspective, can help incumbents fight back.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "07 Dec 2026",
-      "timestamp": "2026-12-07T00:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "f8e458ce7b",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "06 Dec 2026",
-      "timestamp": "2026-12-06T21:42:49+00:00",
-      "score": 4
-    },
-    {
-      "id": "6f0bae459b",
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "06 Dec 2026",
-      "timestamp": "2026-12-06T17:05:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "6fdaff1353",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "06 Dec 2026",
-      "timestamp": "2026-12-06T16:32:36+00:00",
-      "score": 6
-    },
-    {
-      "id": "943fa67d0e",
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "06 Dec 2026",
-      "timestamp": "2026-12-06T12:00:00+00:00",
       "score": 4
     }
   ]
