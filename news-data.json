@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-15T23:01:13.784892+00:00",
+  "updated": "2026-12-16T03:01:01.585442+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "b27a0f6249",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "15 Dec 2026",
+      "timestamp": "2026-12-15T23:35:00+00:00",
+      "score": 4
+    },
     {
       "id": "3d3d089164",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
@@ -2190,17 +2201,6 @@
       "date": "04 Dec 2026",
       "timestamp": "2026-12-04T14:14:01+00:00",
       "score": 4
-    },
-    {
-      "id": "b4b8031ba6",
-      "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "summary": "Last month, I was watching news of  Anthropic’s initial public offering  with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general,",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "04 Dec 2026",
-      "timestamp": "2026-12-04T14:00:01+00:00",
-      "score": 6
     }
   ]
 }
