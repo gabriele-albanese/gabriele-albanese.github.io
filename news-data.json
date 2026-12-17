@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:01:05.544269+00:00",
+  "updated": "2026-12-17T11:00:59.173461+00:00",
   "count": 200,
   "articles": [
     {
@@ -12,6 +12,17 @@
       "date": "17 Dec 2026",
       "timestamp": "2026-12-17T04:53:24+00:00",
       "score": 4
+    },
+    {
+      "id": "2e94190f1c",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T00:00:00+00:00",
+      "score": 5
     },
     {
       "id": "05f8e66f0f",
@@ -2190,17 +2201,6 @@
       "date": "07 Dec 2026",
       "timestamp": "2026-12-07T15:47:33+00:00",
       "score": 5
-    },
-    {
-      "id": "87bbe3fe18",
-      "title": "The New York Times is acquiring Letterboxd for $330M",
-      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "07 Dec 2026",
-      "timestamp": "2026-12-07T14:35:25+00:00",
-      "score": 4
     }
   ]
 }
