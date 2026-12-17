@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-17T21:33:22.949818+00:00",
+  "updated": "2026-12-17T23:01:07.721491+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "0ce5ba1046",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T22:16:36+00:00",
+      "score": 5
+    },
+    {
+      "id": "89c11937e7",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T21:45:45+00:00",
+      "score": 4
+    },
     {
       "id": "ea513bf889",
       "title": "Mercor acknowledges customers paused projects after security incident",
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "08 Dec 2026",
       "timestamp": "2026-12-08T14:00:17+00:00",
-      "score": 4
-    },
-    {
-      "id": "2ff78601cf",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T14:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "ffd8ae8bac",
-      "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "summary": "Listen to this episode on:  Spotify  |  Apple Podcasts   In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level. This time, she&apos;s back with the start of an answer &#x2014; and it begins by admitting a popular beli",
-      "source": "Product Talk",
-      "topic": "pm",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T14:00:00+00:00",
       "score": 4
     }
   ]
