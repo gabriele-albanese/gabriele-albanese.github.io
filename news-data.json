@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-17T17:32:56.050608+00:00",
+  "updated": "2026-12-17T19:01:16.970208+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "1986583a9a",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T18:42:51+00:00",
+      "score": 4
+    },
+    {
+      "id": "bf4e9cd2fa",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T18:29:37+00:00",
+      "score": 4
+    },
+    {
+      "id": "9433151009",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T18:16:09+00:00",
+      "score": 6
+    },
+    {
+      "id": "591d6cee62",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T18:00:08+00:00",
+      "score": 4
+    },
     {
       "id": "74d9d3042a",
       "title": "Global post-election report",
@@ -2157,50 +2201,6 @@
       "date": "08 Dec 2026",
       "timestamp": "2026-12-08T11:00:00+00:00",
       "score": 5
-    },
-    {
-      "id": "48ca9f0251",
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T08:53:06+00:00",
-      "score": 4
-    },
-    {
-      "id": "0fa0ab410c",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T08:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "2c296e2903",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T05:00:00+00:00",
-      "score": 6
-    },
-    {
-      "id": "1f12df5811",
-      "title": "Retail banking: Is remote advisory the key to keeping your customers?",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
-      "summary": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T00:00:00+00:00",
-      "score": 4
     }
   ]
 }
