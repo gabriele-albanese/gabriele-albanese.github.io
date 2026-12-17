@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-17T11:00:59.173461+00:00",
+  "updated": "2026-12-17T11:58:20.160269+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "f1164db38a",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lantha",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "17 Dec 2026",
+      "timestamp": "2026-12-17T11:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "6548855c16",
       "title": "How Higgsfield built a fast-growing business around AI video",
@@ -2190,17 +2201,6 @@
       "date": "07 Dec 2026",
       "timestamp": "2026-12-07T16:46:51+00:00",
       "score": 4
-    },
-    {
-      "id": "eb83a6abd7",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "07 Dec 2026",
-      "timestamp": "2026-12-07T15:47:33+00:00",
-      "score": 5
     }
   ]
 }
