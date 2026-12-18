@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-18T19:01:06.037497+00:00",
+  "updated": "2026-12-18T21:20:46.878098+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "1fe3121e27",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T21:06:44+00:00",
+      "score": 4
+    },
+    {
+      "id": "0e0621b8ee",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T20:48:26+00:00",
+      "score": 5
+    },
     {
       "id": "4519756e69",
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -22,6 +44,17 @@
       "topic": "tech",
       "date": "18 Dec 2026",
       "timestamp": "2026-12-18T16:33:45+00:00",
+      "score": 4
+    },
+    {
+      "id": "03c64c58fb",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T16:00:00+00:00",
       "score": 4
     },
     {
@@ -55,6 +88,17 @@
       "topic": "tech",
       "date": "18 Dec 2026",
       "timestamp": "2026-12-18T12:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "eb26097c61",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T11:30:00+00:00",
       "score": 4
     },
     {
@@ -2157,50 +2201,6 @@
       "date": "08 Dec 2026",
       "timestamp": "2026-12-08T22:54:27+00:00",
       "score": 4
-    },
-    {
-      "id": "eb3ce7f471",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T20:32:13+00:00",
-      "score": 4
-    },
-    {
-      "id": "42d6fa384f",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T19:45:07+00:00",
-      "score": 5
-    },
-    {
-      "id": "e172e7165a",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T19:44:47+00:00",
-      "score": 5
-    },
-    {
-      "id": "87fce9454c",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T18:00:00+00:00",
-      "score": 5
     }
   ]
 }
