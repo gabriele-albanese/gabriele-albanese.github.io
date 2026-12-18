@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-18T07:01:12.604801+00:00",
+  "updated": "2026-12-18T11:01:03.970322+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "e6e7798541",
+      "title": "The shocking methane math of the data center development boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to An",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T10:00:00+00:00",
+      "score": 5
+    },
     {
       "id": "aa11408002",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -2190,17 +2201,6 @@
       "date": "08 Dec 2026",
       "timestamp": "2026-12-08T15:47:40+00:00",
       "score": 5
-    },
-    {
-      "id": "04af65399c",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T15:01:22+00:00",
-      "score": 4
     }
   ]
 }
