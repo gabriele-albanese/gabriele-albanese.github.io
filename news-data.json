@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-17T23:01:07.721491+00:00",
+  "updated": "2026-12-18T02:52:25.172702+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "aa11408002",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T01:32:25+00:00",
+      "score": 4
+    },
+    {
+      "id": "e4e3890343",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T01:02:00+00:00",
+      "score": 4
+    },
     {
       "id": "0ce5ba1046",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "08 Dec 2026",
       "timestamp": "2026-12-08T15:01:22+00:00",
-      "score": 4
-    },
-    {
-      "id": "6c24fbb88e",
-      "title": "The management training you never got",
-      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T14:31:17+00:00",
-      "score": 4
-    },
-    {
-      "id": "2404700911",
-      "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
-      "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
-      "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T14:00:17+00:00",
       "score": 4
     }
   ]
