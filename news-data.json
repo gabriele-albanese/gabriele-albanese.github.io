@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-18T21:20:46.878098+00:00",
+  "updated": "2026-12-18T23:01:15.650768+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "3c125afc55",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T21:59:31+00:00",
+      "score": 5
+    },
     {
       "id": "1fe3121e27",
       "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -155,6 +166,17 @@
       "date": "18 Dec 2026",
       "timestamp": "2026-12-18T01:02:00+00:00",
       "score": 4
+    },
+    {
+      "id": "a196383d75",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "18 Dec 2026",
+      "timestamp": "2026-12-18T00:00:00+00:00",
+      "score": 5
     },
     {
       "id": "ec98f1bb12",
@@ -2179,28 +2201,6 @@
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T00:00:00+00:00",
       "score": 5
-    },
-    {
-      "id": "7b2ca1b474",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T23:06:51+00:00",
-      "score": 4
-    },
-    {
-      "id": "da0e679282",
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "08 Dec 2026",
-      "timestamp": "2026-12-08T22:54:27+00:00",
-      "score": 4
     }
   ]
 }
