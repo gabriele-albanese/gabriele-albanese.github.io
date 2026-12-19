@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:38:06.117294+00:00",
+  "updated": "2026-12-19T23:00:59.860407+00:00",
   "count": 200,
   "articles": [
     {
@@ -11,6 +11,17 @@
       "topic": "tech",
       "date": "19 Dec 2026",
       "timestamp": "2026-12-19T20:05:57+00:00",
+      "score": 4
+    },
+    {
+      "id": "a3d944ad55",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "summary": "Generative AI has led  to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated  US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferre",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "19 Dec 2026",
+      "timestamp": "2026-12-19T14:00:01+00:00",
       "score": 4
     },
     {
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T11:45:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a224b4b43f",
-      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-      "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T10:00:00+00:00",
       "score": 4
     }
   ]
