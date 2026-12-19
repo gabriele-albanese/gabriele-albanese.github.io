@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-19T03:00:58.042429+00:00",
+  "updated": "2026-12-19T07:01:00.070017+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "7a9d1cd2c6",
+      "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+      "url": "https://www.wired.com/story/dazn-promo-code/",
+      "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "19 Dec 2026",
+      "timestamp": "2026-12-19T06:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "3c125afc55",
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -2189,17 +2200,6 @@
       "topic": "ai",
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T09:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a9532fb585",
-      "title": "‘You can’t outwork this job’: Nitin Nohria on the reality of being CEO",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/you-cant-outwork-this-job-nitin-nohria-on-the-reality-of-being-ceo",
-      "summary": "The former dean of Harvard Business School shares several disciplines for finding success at the top, including firing yourself every three years and writing your retirement speech on day one.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T00:00:00+00:00",
       "score": 4
     }
   ]
