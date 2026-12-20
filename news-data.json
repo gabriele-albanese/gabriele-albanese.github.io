@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-20T07:01:01.204913+00:00",
+  "updated": "2026-12-20T11:00:57.454668+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "0b30e2651a",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "20 Dec 2026",
+      "timestamp": "2026-12-20T10:30:00+00:00",
+      "score": 4
+    },
     {
       "id": "80b55bc7f0",
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T13:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "c8fb2233c7",
-      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T11:45:00+00:00",
       "score": 4
     }
   ]
