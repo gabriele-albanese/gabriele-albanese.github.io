@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-20T11:16:13.510681+00:00",
+  "updated": "2026-12-20T15:00:59.345469+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "826a35c0b7",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "20 Dec 2026",
+      "timestamp": "2026-12-20T12:05:36+00:00",
+      "score": 4
+    },
+    {
+      "id": "e2d9a0c467",
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "20 Dec 2026",
+      "timestamp": "2026-12-20T11:30:00+00:00",
+      "score": 4
+    },
     {
       "id": "0b30e2651a",
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -2178,28 +2200,6 @@
       "topic": "ai",
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T13:10:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "f75ea7359c",
-      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
-      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-      "summary": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T13:02:44+00:00",
-      "score": 5
-    },
-    {
-      "id": "dcf932117b",
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T13:00:00+00:00",
       "score": 4
     }
   ]
