@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-21T19:01:04.423005+00:00",
+  "updated": "2026-12-21T23:01:01.652030+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "5224544e09",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T21:55:48+00:00",
+      "score": 4
+    },
+    {
+      "id": "4b86ebd783",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T21:52:38+00:00",
+      "score": 4
+    },
+    {
+      "id": "4ff1408e36",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T21:41:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "f6c8b31ce8",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T21:35:40+00:00",
+      "score": 5
+    },
+    {
+      "id": "b51d5f95f9",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T21:31:09+00:00",
+      "score": 4
+    },
+    {
+      "id": "6de10fd07a",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Pricing will remain the same for both models.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T19:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "7b0d00980a",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune d",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T19:26:41+00:00",
+      "score": 5
+    },
     {
       "id": "9c5da6acef",
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -132,6 +209,17 @@
       "topic": "ai",
       "date": "21 Dec 2026",
       "timestamp": "2026-12-21T05:44:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "95749477a1",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T00:00:00+00:00",
       "score": 5
     },
     {
@@ -2113,94 +2201,6 @@
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T22:30:00+00:00",
       "score": 4
-    },
-    {
-      "id": "1b0fb1c74e",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T22:26:39+00:00",
-      "score": 4
-    },
-    {
-      "id": "417ee2cd32",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T22:19:32+00:00",
-      "score": 4
-    },
-    {
-      "id": "f9974f0c89",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T21:48:56+00:00",
-      "score": 4
-    },
-    {
-      "id": "fb9402ac21",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T21:17:22+00:00",
-      "score": 5
-    },
-    {
-      "id": "bb3636459e",
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T21:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "e812542416",
-      "title": "AI’s Jevons paradox may be losing steam",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T20:04:30+00:00",
-      "score": 4
-    },
-    {
-      "id": "6985dfa9a8",
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T19:45:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "7e0a2d0f04",
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T19:11:23+00:00",
-      "score": 5
     }
   ]
 }
