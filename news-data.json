@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-21T13:38:44.428684+00:00",
+  "updated": "2026-12-21T15:01:14.554732+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "242699c143",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T14:52:36+00:00",
+      "score": 4
+    },
+    {
+      "id": "c93e9c5b25",
+      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T14:41:07+00:00",
+      "score": 4
+    },
+    {
+      "id": "e3de0364fd",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T14:34:10+00:00",
+      "score": 5
+    },
+    {
+      "id": "6ec55bfb4c",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T14:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "59f3487ec2",
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
@@ -34,6 +78,28 @@
       "date": "21 Dec 2026",
       "timestamp": "2026-12-21T10:45:00+00:00",
       "score": 4
+    },
+    {
+      "id": "da1f23461a",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T06:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "0b22b90d4d",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "21 Dec 2026",
+      "timestamp": "2026-12-21T05:44:00+00:00",
+      "score": 5
     },
     {
       "id": "6c602677ac",
@@ -2135,72 +2201,6 @@
       "date": "09 Dec 2026",
       "timestamp": "2026-12-09T18:00:00+00:00",
       "score": 5
-    },
-    {
-      "id": "b88e36a4de",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T17:50:19+00:00",
-      "score": 4
-    },
-    {
-      "id": "a9db8aea93",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T17:47:47+00:00",
-      "score": 5
-    },
-    {
-      "id": "9519417942",
-      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-      "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Googl",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T16:33:45+00:00",
-      "score": 4
-    },
-    {
-      "id": "329092bf24",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T16:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "c45a641fbc",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T15:25:26+00:00",
-      "score": 6
-    },
-    {
-      "id": "8bffa89bb4",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former ",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T14:54:05+00:00",
-      "score": 4
     }
   ]
 }
