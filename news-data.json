@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-22T13:01:26.804031+00:00",
+  "updated": "2026-12-22T15:01:06.454648+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "4ee93146d4",
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
+      "summary": "In 2017, a paper  transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the   T   in ChatGPT). At the time, the standard for processing data sequences such as text was a method",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "22 Dec 2026",
+      "timestamp": "2026-12-22T14:00:01+00:00",
+      "score": 6
+    },
+    {
+      "id": "b1d8e2fc81",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "22 Dec 2026",
+      "timestamp": "2026-12-22T00:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "5224544e09",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -2179,28 +2201,6 @@
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T00:00:00+00:00",
       "score": 5
-    },
-    {
-      "id": "28a3cd87ae",
-      "title": "Business value and disruption from AI",
-      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
-      "summary": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "6c46f96f74",
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "09 Dec 2026",
-      "timestamp": "2026-12-09T22:45:59+00:00",
-      "score": 4
     }
   ]
 }
