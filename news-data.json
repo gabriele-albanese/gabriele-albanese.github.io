@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-23T07:01:06.120806+00:00",
+  "updated": "2026-12-23T11:01:02.252095+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "08c83fbb60",
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T10:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "76fdafa87b",
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T10:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "f8ac6dd91b",
+      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "ba94495146",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -2167,39 +2200,6 @@
       "topic": "tech",
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T14:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "ad2b6a1baa",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T13:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "ba319ed3d5",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T12:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "1385b8c1e9",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T11:00:00+00:00",
       "score": 4
     }
   ]
