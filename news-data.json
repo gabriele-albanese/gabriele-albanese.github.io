@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-23T15:01:03.695774+00:00",
+  "updated": "2026-12-23T19:01:03.068284+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "e50e1488e8",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T18:51:10+00:00",
+      "score": 5
+    },
+    {
+      "id": "ef0707921c",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T15:34:47+00:00",
+      "score": 4
+    },
+    {
+      "id": "bc34483468",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T15:30:14+00:00",
+      "score": 4
+    },
     {
       "id": "6a21f00222",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
@@ -2168,39 +2201,6 @@
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T15:00:00+00:00",
       "score": 4
-    },
-    {
-      "id": "52ae5c8c91",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T14:58:02+00:00",
-      "score": 4
-    },
-    {
-      "id": "849ecc6332",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T14:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "e0ee791104",
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T14:00:00+00:00",
-      "score": 6
     }
   ]
 }
