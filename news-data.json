@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-24T07:01:08.627848+00:00",
+  "updated": "2026-12-24T11:01:05.857716+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "c8385a7f4c",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a ",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "24 Dec 2026",
+      "timestamp": "2026-12-24T10:00:00+00:00",
+      "score": 5
+    },
     {
       "id": "23947ee38f",
       "title": "In Memoriam: Clint Eastwood",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T16:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "39f82e3d7b",
-      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-      "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T15:15:14+00:00",
       "score": 4
     }
   ]
