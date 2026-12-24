@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-24T15:01:03.271540+00:00",
+  "updated": "2026-12-24T19:01:05.618908+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "8ec6c4b2d3",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "24 Dec 2026",
+      "timestamp": "2026-12-24T16:38:02+00:00",
+      "score": 4
+    },
+    {
+      "id": "92405b384c",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "24 Dec 2026",
+      "timestamp": "2026-12-24T16:01:28+00:00",
+      "score": 4
+    },
     {
       "id": "92a407871b",
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -2178,28 +2200,6 @@
       "topic": "ai",
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T17:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "186609de09",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T16:39:55+00:00",
-      "score": 4
-    },
-    {
-      "id": "f6fe82df2e",
-      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T16:00:00+00:00",
       "score": 4
     }
   ]
