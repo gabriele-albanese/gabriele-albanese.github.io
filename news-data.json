@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-23T23:01:02.544887+00:00",
+  "updated": "2026-12-24T03:01:04.616335+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "23947ee38f",
+      "title": "In Memoriam: Clint Eastwood",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "source": "Ars Technica",
+      "topic": "tech",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T23:10:59+00:00",
+      "score": 4
+    },
     {
       "id": "e50e1488e8",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -89,6 +100,17 @@
       "date": "23 Dec 2026",
       "timestamp": "2026-12-23T10:00:00+00:00",
       "score": 4
+    },
+    {
+      "id": "77d701e993",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source": "OpenAI Blog",
+      "topic": "ai",
+      "date": "23 Dec 2026",
+      "timestamp": "2026-12-23T00:00:00+00:00",
+      "score": 5
     },
     {
       "id": "ba94495146",
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T15:15:14+00:00",
-      "score": 4
-    },
-    {
-      "id": "eb02142806",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T15:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "412dccaf82",
-      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T15:00:00+00:00",
       "score": 4
     }
   ]
