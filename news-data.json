@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-25T11:01:27.119503+00:00",
+  "updated": "2026-12-25T12:43:23.588239+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "a9bc913bfe",
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "25 Dec 2026",
+      "timestamp": "2026-12-25T11:15:00+00:00",
+      "score": 4
+    },
     {
       "id": "a61f36e219",
       "title": "Everything to Look for When Buying a New Laptop Right Now",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T18:49:39+00:00",
-      "score": 4
-    },
-    {
-      "id": "ebd8d2082b",
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T18:38:50+00:00",
       "score": 4
     }
   ]
