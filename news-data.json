@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-26T17:19:22.964336+00:00",
+  "updated": "2026-12-26T19:01:15.521260+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "a31adae3e0",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "26 Dec 2026",
+      "timestamp": "2026-12-26T18:25:12+00:00",
+      "score": 4
+    },
     {
       "id": "89b85f66fc",
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -2190,17 +2201,6 @@
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T23:21:20+00:00",
       "score": 5
-    },
-    {
-      "id": "78c409ba49",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T22:31:22+00:00",
-      "score": 4
     }
   ]
 }
