@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-25T23:01:06.547387+00:00",
+  "updated": "2026-12-26T03:01:02.804734+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "14e346f60a",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "25 Dec 2026",
+      "timestamp": "2026-12-25T23:25:29+00:00",
+      "score": 4
+    },
     {
       "id": "a9bc913bfe",
       "title": "Element Roku TV Smart Projector Review: Simply Budget",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "10 Dec 2026",
       "timestamp": "2026-12-10T19:48:22+00:00",
-      "score": 4
-    },
-    {
-      "id": "46ba075175",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "10 Dec 2026",
-      "timestamp": "2026-12-10T18:49:39+00:00",
       "score": 4
     }
   ]
