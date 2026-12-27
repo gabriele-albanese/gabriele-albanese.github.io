@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-27T11:01:03.802076+00:00",
+  "updated": "2026-12-27T12:12:19.396829+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "00079c474f",
+      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "27 Dec 2026",
+      "timestamp": "2026-12-27T12:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "6de1e13fa1",
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "27 Dec 2026",
+      "timestamp": "2026-12-27T11:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "0283fc45c7",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "27 Dec 2026",
+      "timestamp": "2026-12-27T11:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "751c0e4e65",
       "title": "It’s Official. I’m a Widget Guy Now",
@@ -2163,39 +2196,6 @@
       "title": "Scaling agentic AI across the healthcare revenue cycle",
       "url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
       "summary": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "0dc7658707",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "2b5aae1dd5",
-      "title": "Supply chain resilience in a semiconductor-powered world",
-      "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
-      "summary": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T00:00:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "3f5e0f4799",
-      "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
-      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
-      "summary": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers.",
       "source": "McKinsey",
       "topic": "business",
       "date": "11 Dec 2026",
