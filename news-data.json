@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-28T11:01:03.532166+00:00",
+  "updated": "2026-12-28T14:55:42.977907+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "a28c167be6",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "28 Dec 2026",
+      "timestamp": "2026-12-28T14:04:00+00:00",
+      "score": 4
+    },
     {
       "id": "8f1a811440",
       "title": "What’s next in space for 2027",
@@ -44,6 +55,17 @@
       "topic": "tech",
       "date": "27 Dec 2026",
       "timestamp": "2026-12-27T16:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "d646050bd1",
+      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert.  JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, calle",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "27 Dec 2026",
+      "timestamp": "2026-12-27T15:00:02+00:00",
       "score": 4
     },
     {
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "11 Dec 2026",
       "timestamp": "2026-12-11T16:10:27+00:00",
-      "score": 4
-    },
-    {
-      "id": "2f6290b253",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it mi",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T13:10:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "b0bbc69765",
-      "title": "Humans Have Rights. Machines Do Not",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "summary": "This    story    was originally published by    Tech Policy Press   .   Last year,  Character.AI   asked  a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its cha",
-      "source": "IEEE Spectrum",
-      "topic": "tech",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T13:06:01+00:00",
       "score": 4
     }
   ]
