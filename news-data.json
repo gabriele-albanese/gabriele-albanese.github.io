@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-28T07:01:01.288947+00:00",
+  "updated": "2026-12-28T11:01:03.532166+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "8f1a811440",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "28 Dec 2026",
+      "timestamp": "2026-12-28T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "9cf3196e7a",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -2190,17 +2201,6 @@
       "date": "11 Dec 2026",
       "timestamp": "2026-12-11T13:06:01+00:00",
       "score": 4
-    },
-    {
-      "id": "752b5aac0e",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to i",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T10:00:00+00:00",
-      "score": 5
     }
   ]
 }
