@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-28T15:01:20.990587+00:00",
+  "updated": "2026-12-28T19:01:09.688417+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "96d9869178",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "28 Dec 2026",
+      "timestamp": "2026-12-28T16:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "d4558d9283",
       "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "11 Dec 2026",
       "timestamp": "2026-12-11T18:35:40+00:00",
-      "score": 4
-    },
-    {
-      "id": "6337ac7037",
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T18:23:07+00:00",
       "score": 4
     }
   ]
