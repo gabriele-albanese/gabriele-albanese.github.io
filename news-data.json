@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-29T15:01:07.006894+00:00",
+  "updated": "2026-12-29T19:01:06.256727+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "18436807aa",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T16:17:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "c169023a14",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T16:05:00+00:00",
+      "score": 5
+    },
+    {
+      "id": "55f6ddeb59",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T16:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "f516b37d55",
+      "title": "Who Gets the Moon’s Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "summary": "In October and November  of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too.     They’ll gather at the   International Telecommunication Union  ’s  Wor",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T15:00:03+00:00",
+      "score": 4
+    },
+    {
+      "id": "ba3e490dc1",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "source": "Google AI Blog",
+      "topic": "ai",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T15:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "357521da09",
       "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
@@ -2145,61 +2200,6 @@
       "topic": "tech",
       "date": "13 Dec 2026",
       "timestamp": "2026-12-13T19:33:17+00:00",
-      "score": 5
-    },
-    {
-      "id": "91002a1934",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "13 Dec 2026",
-      "timestamp": "2026-12-13T18:46:34+00:00",
-      "score": 4
-    },
-    {
-      "id": "c9bf666b5b",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, &#8220;dancing bearware,&#8221; and the two things every great product team does",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "13 Dec 2026",
-      "timestamp": "2026-12-13T13:31:59+00:00",
-      "score": 4
-    },
-    {
-      "id": "587b8e81f3",
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "url": "https://www.wired.com/review/rocco-essential-fridge/",
-      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "13 Dec 2026",
-      "timestamp": "2026-12-13T12:04:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "a0075ef574",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "12 Dec 2026",
-      "timestamp": "2026-12-12T20:50:56+00:00",
-      "score": 4
-    },
-    {
-      "id": "63ba25e1d0",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "12 Dec 2026",
-      "timestamp": "2026-12-12T18:00:00+00:00",
       "score": 5
     }
   ]
