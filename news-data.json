@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-29T11:01:09.599073+00:00",
+  "updated": "2026-12-29T14:03:05.371850+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "ce2903188a",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T11:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "61248a9d0b",
+      "title": "Get Ready for AI in Your Brain",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T11:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "56f022d74e",
       "title": "The Worst Hacks of 2026",
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "12 Dec 2026",
       "timestamp": "2026-12-12T17:27:55+00:00",
-      "score": 4
-    },
-    {
-      "id": "5e6ad992e1",
-      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-      "summary": "Community Wisdom 309",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "12 Dec 2026",
-      "timestamp": "2026-12-12T16:54:41+00:00",
-      "score": 5
-    },
-    {
-      "id": "cdcc29393d",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T22:44:19+00:00",
       "score": 4
     }
   ]
