@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-29T07:01:18.893268+00:00",
+  "updated": "2026-12-29T11:01:09.599073+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "56f022d74e",
+      "title": "The Worst Hacks of 2026",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "25bb7aaa77",
       "title": "Can a word-guessing game keep AI under control?",
@@ -2189,17 +2200,6 @@
       "topic": "tech",
       "date": "11 Dec 2026",
       "timestamp": "2026-12-11T22:44:19+00:00",
-      "score": 4
-    },
-    {
-      "id": "71c0b60542",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "source": "Ars Technica",
-      "topic": "tech",
-      "date": "11 Dec 2026",
-      "timestamp": "2026-12-11T21:21:37+00:00",
       "score": 4
     }
   ]
