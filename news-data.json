@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-30T15:01:20.076977+00:00",
+  "updated": "2026-12-30T19:01:20.660311+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "524361ee29",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Dec 2026",
+      "timestamp": "2026-12-30T15:27:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "11851aadea",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "summary": "Sunlike Fusion Reactors       Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems  plans to switch on  its  Sparc test reactor.  If successfu",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "30 Dec 2026",
+      "timestamp": "2026-12-30T15:00:03+00:00",
+      "score": 4
+    },
     {
       "id": "b7f212bd97",
       "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
@@ -2178,28 +2200,6 @@
       "topic": "pm",
       "date": "14 Dec 2026",
       "timestamp": "2026-12-14T16:01:57+00:00",
-      "score": 4
-    },
-    {
-      "id": "38762b8952",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year f",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T13:10:00+00:00",
-      "score": 5
-    },
-    {
-      "id": "920a014b60",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T12:00:00+00:00",
       "score": 4
     }
   ]
