@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-29T23:01:04.510363+00:00",
+  "updated": "2026-12-30T03:01:05.530606+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "4e4637d235",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T23:23:56+00:00",
+      "score": 4
+    },
     {
       "id": "cc4d886dbb",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -11,6 +22,17 @@
       "topic": "tech",
       "date": "29 Dec 2026",
       "timestamp": "2026-12-29T20:15:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "2284a0876d",
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded  Stata Center  room in October and presented a research paper she’d co-authored on  axonal degeneration  at the  IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani,",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "29 Dec 2026",
+      "timestamp": "2026-12-29T19:00:03+00:00",
       "score": 4
     },
     {
@@ -2178,28 +2200,6 @@
       "topic": "business",
       "date": "14 Dec 2026",
       "timestamp": "2026-12-14T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "4c30be39fa",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "13 Dec 2026",
-      "timestamp": "2026-12-13T21:51:05+00:00",
-      "score": 4
-    },
-    {
-      "id": "c5be1bd98f",
-      "title": "The best apps to make new friends right now",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "13 Dec 2026",
-      "timestamp": "2026-12-13T20:00:00+00:00",
       "score": 4
     }
   ]
