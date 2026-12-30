@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-30T13:15:13.917852+00:00",
+  "updated": "2026-12-30T15:01:20.076977+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "b7f212bd97",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "topic": "tech",
+      "date": "30 Dec 2026",
+      "timestamp": "2026-12-30T15:00:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "56d1eb132d",
+      "title": "Top Tech 2027",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless.  Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data cente",
+      "source": "IEEE Spectrum",
+      "topic": "tech",
+      "date": "30 Dec 2026",
+      "timestamp": "2026-12-30T13:51:35+00:00",
+      "score": 4
+    },
     {
       "id": "f4998619f0",
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -2179,28 +2201,6 @@
       "date": "14 Dec 2026",
       "timestamp": "2026-12-14T12:00:00+00:00",
       "score": 4
-    },
-    {
-      "id": "edf8a69333",
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-      "source": "Wired",
-      "topic": "tech",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T11:30:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "1b9ca41ad2",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th",
-      "source": "MIT Technology Review",
-      "topic": "ai",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T10:00:00+00:00",
-      "score": 5
     }
   ]
 }
