@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-30T07:01:09.836019+00:00",
+  "updated": "2026-12-30T11:01:22.986642+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "94b489760d",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editoria",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "30 Dec 2026",
+      "timestamp": "2026-12-30T10:00:00+00:00",
+      "score": 5
+    },
     {
       "id": "4e4637d235",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -2185,17 +2196,6 @@
       "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
       "url": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
       "summary": "Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of continuous learning and unabashed creativity leads to better ideas and patient outcomes.",
-      "source": "McKinsey",
-      "topic": "business",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T00:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "3815c2e1f7",
-      "title": "How Visma is building a software business for the AI era",
-      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
-      "summary": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change.",
       "source": "McKinsey",
       "topic": "business",
       "date": "14 Dec 2026",
