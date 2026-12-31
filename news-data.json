@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-31T07:01:08.272710+00:00",
+  "updated": "2026-12-31T11:01:04.438864+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "0aa756e215",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "31 Dec 2026",
+      "timestamp": "2026-12-31T10:30:00+00:00",
+      "score": 4
+    },
+    {
+      "id": "729edae959",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accou",
+      "source": "MIT Technology Review",
+      "topic": "ai",
+      "date": "31 Dec 2026",
+      "timestamp": "2026-12-31T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "524361ee29",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -2178,28 +2200,6 @@
       "topic": "tech",
       "date": "14 Dec 2026",
       "timestamp": "2026-12-14T17:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "0c6e4b94e0",
-      "title": "Vay is bringing its remotely driven cars to robotaxi country",
-      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
-      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T16:42:43+00:00",
-      "score": 4
-    },
-    {
-      "id": "51a819c4ee",
-      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-      "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
-      "source": "Lenny's Newsletter",
-      "topic": "pm",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T16:01:57+00:00",
       "score": 4
     }
   ]
