@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-31T11:01:04.438864+00:00",
+  "updated": "2026-12-31T13:32:47.892049+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "d2b17fc1c8",
+      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "31 Dec 2026",
+      "timestamp": "2026-12-31T11:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "0aa756e215",
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
@@ -2190,17 +2201,6 @@
       "date": "14 Dec 2026",
       "timestamp": "2026-12-14T17:00:00+00:00",
       "score": 5
-    },
-    {
-      "id": "84738908e4",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "source": "TechCrunch",
-      "topic": "tech",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T17:00:00+00:00",
-      "score": 4
     }
   ]
 }
