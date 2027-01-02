@@ -1,7 +1,18 @@
 {
-  "updated": "2027-01-02T07:01:04.026839+00:00",
+  "updated": "2027-01-02T11:00:57.100772+00:00",
   "count": 200,
   "articles": [
+    {
+      "id": "9f666d3aad",
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+      "summary": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too.",
+      "source": "Wired",
+      "topic": "tech",
+      "date": "02 Jan 2027",
+      "timestamp": "2027-01-02T10:00:00+00:00",
+      "score": 4
+    },
     {
       "id": "d9273e7d96",
       "title": "The government squeezes in one more startup stake before 2027",
@@ -2185,17 +2196,6 @@
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "source": "OpenAI Blog",
-      "topic": "ai",
-      "date": "14 Dec 2026",
-      "timestamp": "2026-12-14T18:00:00+00:00",
-      "score": 4
-    },
-    {
-      "id": "6ed95464f4",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "source": "OpenAI Blog",
       "topic": "ai",
       "date": "14 Dec 2026",
